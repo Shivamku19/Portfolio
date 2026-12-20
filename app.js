@@ -1,4 +1,29 @@
 document.addEventListener('DOMContentLoaded', () => {
+    // Persistent Theme Toggle (Light / Dark)
+    const themeToggle = document.getElementById('theme-toggle');
+    const root = document.documentElement;
+    const savedTheme = localStorage.getItem('portfolio-theme');
+    const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+
+    if (savedTheme === 'dark' || (!savedTheme && prefersDark)) {
+        root.setAttribute('data-theme', 'dark');
+    }
+
+    if (themeToggle) {
+        themeToggle.addEventListener('click', () => {
+            const isDark = root.getAttribute('data-theme') === 'dark';
+            if (isDark) {
+                root.removeAttribute('data-theme');
+                localStorage.setItem('portfolio-theme', 'light');
+                themeToggle.setAttribute('aria-label', 'Switch to dark mode');
+            } else {
+                root.setAttribute('data-theme', 'dark');
+                localStorage.setItem('portfolio-theme', 'dark');
+                themeToggle.setAttribute('aria-label', 'Switch to light mode');
+            }
+        });
+    }
+
     // Navbar scroll effect
     const navbar = document.querySelector('.navbar');
     
