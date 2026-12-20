@@ -133,4 +133,23 @@ document.addEventListener('DOMContentLoaded', () => {
             setTimeout(typeLoop, 1600);
         }
     }
+
+    // Skill category filtering
+    const skillTabs = document.querySelectorAll('[data-skill-filter]');
+    const skillCards = document.querySelectorAll('[data-skill-category]');
+
+    skillTabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+            const filter = tab.dataset.skillFilter;
+            skillTabs.forEach(t => {
+                const active = t === tab;
+                t.classList.toggle('active', active);
+                t.setAttribute('aria-selected', String(active));
+            });
+            skillCards.forEach(card => {
+                const show = filter === 'all' || card.dataset.skillCategory === filter;
+                card.classList.toggle('is-hidden', !show);
+            });
+        });
+    });
 });
