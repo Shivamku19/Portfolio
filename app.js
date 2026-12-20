@@ -172,4 +172,106 @@ document.addEventListener('DOMContentLoaded', () => {
             });
         });
     });
+
+    // Interactive Project Detail Modal
+    const projectData = {
+        welth: {
+            badge: 'Featured · Fintech AI',
+            date: 'July 2026 – August 2026',
+            title: 'Welth — Automated Finance Management Platform',
+            summary: 'A serverless full-stack financial management platform engineered with Next.js 16 and Tailwind CSS v4 to track income, expenses, budgets, and recurring transactions with automated AI categorization.',
+            highlights: [
+                'Achieved a 90+ Lighthouse score across core interactive Recharts analytics dashboards.',
+                'Structured a serverless backend using 10+ Next.js Server Actions and Prisma ORM across 4 PostgreSQL models.',
+                'Integrated the Google Gemini API for 100% automated transaction categorization and receipt intelligence.',
+                'Managed asynchronous workflows and scheduled cron jobs via Inngest, protected at the edge with Arcjet.'
+            ],
+            tech: ['Next.js 16', 'Tailwind CSS v4', 'Prisma ORM', 'PostgreSQL', 'Google Gemini API', 'Inngest', 'Arcjet', 'Recharts'],
+            github: 'https://github.com/Shivamku19/Welth'
+        },
+        careconnect: {
+            badge: 'Featured · Telehealth',
+            date: 'July 2026 – August 2026',
+            title: 'CareConnect — Telehealth & Consultation Platform',
+            summary: 'A role-based telemedicine platform enabling patients, doctors, and administrators to schedule appointments, manage credits reliably, and hold secure real-time video consultations.',
+            highlights: [
+                'Powered 3 role-specific dashboards with Clerk RBAC, 25+ Next.js Server Actions, and 5 PostgreSQL models.',
+                'Designed a credit-based appointment booking system using atomic Prisma transactions on Neon Postgres for 100% reliability on bookings and refunds.',
+                'Deployed real-time HD video consultations using Vonage Server SDK and WebRTC.',
+                'Secured all application routes at the edge using Next.js Middleware.'
+            ],
+            tech: ['Next.js 16', 'Clerk RBAC', 'Prisma ORM', 'Neon Postgres', 'Vonage SDK', 'WebRTC'],
+            github: 'https://github.com/Shivamku19/CareConnect'
+        },
+        aigym: {
+            badge: 'Featured · Computer Vision AI',
+            date: 'Present',
+            title: 'Realtime-AI-GYM Trainer',
+            summary: 'An AI-powered real-time fitness coach that watches live webcam video, tracks joint angles, counts reps and sets automatically, and delivers instant voice coaching feedback.',
+            highlights: [
+                'Built live pose detection using MediaPipe and OpenCV with automatic rep/set counting across 5 exercises via joint angle tracking.',
+                'Integrated Groq LLM (LLaMA 3.3 70B) for intelligent coaching feedback and gTTS 2.5 for instant voice guidance during workouts.',
+                'Implemented live webcam streaming via Streamlit-WebRTC with real-time skeleton visualization overlay.',
+                'Added persistent SQLite database integration to record and review workout history.'
+            ],
+            tech: ['Python', 'MediaPipe', 'OpenCV', 'Streamlit-WebRTC', 'Groq LLM', 'LLaMA 3.3 70B', 'gTTS', 'SQLite'],
+            github: 'https://github.com/Shivamku19/Realtime-AI-Gym-Trainer'
+        },
+        thinkmate: {
+            badge: 'AI SaaS · MERN',
+            date: '2026',
+            title: 'Thinkmate — Conversational AI SaaS Platform',
+            summary: 'A full-stack conversational AI web application featuring real-time AI chat powered by OpenAI, subscription monetization, and optimized cloud media delivery.',
+            highlights: [
+                'Built an interactive conversational AI interface using the OpenAI API with responsive Tailwind CSS styling.',
+                'Implemented secure JWT authentication and protected user session management across the MERN stack.',
+                'Integrated Stripe payments for premium subscription tiers and billing workflows.',
+                'Added ImageKit integration for fast, optimized media storage and delivery.'
+            ],
+            tech: ['MongoDB', 'Express.js', 'React.js', 'Node.js', 'OpenAI API', 'Stripe', 'JWT', 'ImageKit'],
+            github: 'https://github.com/Shivamku19/Thinkmate'
+        }
+    };
+
+    const projectModal = document.getElementById('project-modal');
+    const closeProjectModal = () => {
+        if (!projectModal) return;
+        projectModal.hidden = true;
+        document.body.style.overflow = '';
+    };
+
+    if (projectModal) {
+        const badgeEl = document.getElementById('modal-project-badge');
+        const dateEl = document.getElementById('modal-project-date');
+        const titleEl = document.getElementById('modal-project-title');
+        const summaryEl = document.getElementById('modal-project-summary');
+        const highlightsEl = document.getElementById('modal-project-highlights');
+        const techEl = document.getElementById('modal-project-tech');
+        const githubEl = document.getElementById('modal-project-github');
+
+        document.querySelectorAll('[data-open-project]').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const info = projectData[btn.dataset.openProject];
+                if (!info) return;
+                badgeEl.textContent = info.badge;
+                dateEl.textContent = info.date;
+                titleEl.textContent = info.title;
+                summaryEl.textContent = info.summary;
+                highlightsEl.innerHTML = info.highlights.map(item => `<li>${item}</li>`).join('');
+                techEl.innerHTML = info.tech.map(t => `<span>${t}</span>`).join('');
+                githubEl.href = info.github;
+                projectModal.hidden = false;
+                document.body.style.overflow = 'hidden';
+            });
+        });
+
+        document.getElementById('project-modal-close')?.addEventListener('click', closeProjectModal);
+        document.getElementById('project-modal-done')?.addEventListener('click', closeProjectModal);
+        projectModal.addEventListener('click', (e) => {
+            if (e.target === projectModal) closeProjectModal();
+        });
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && !projectModal.hidden) closeProjectModal();
+        });
+    }
 });
