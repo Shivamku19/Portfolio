@@ -253,30 +253,41 @@
 
         <section id="skills" class="skills section">
             <div class="container">
-                <h2 class="section-title">Skills & Expertise</h2>
+                <div class="section-header">
+                    <span class="section-eyebrow">Technical Arsenal</span>
+                    <h2 class="section-title">Skills &amp; Expertise</h2>
+                    <p class="section-subtitle">Technologies I use to design, build, scale, and ship production full-stack and AI-powered applications.</p>
+                </div>
+                <div class="filter-tabs" role="tablist" aria-label="Filter skills" id="skill-filters">
+                    <button type="button" class="filter-tab active" data-skill-filter="all" role="tab" aria-selected="true">All</button>
+                    <button type="button" class="filter-tab" data-skill-filter="languages" role="tab" aria-selected="false">Languages</button>
+                    <button type="button" class="filter-tab" data-skill-filter="frameworks" role="tab" aria-selected="false">Frameworks &amp; AI</button>
+                    <button type="button" class="filter-tab" data-skill-filter="tools" role="tab" aria-selected="false">Cloud &amp; Tools</button>
+                    <button type="button" class="filter-tab" data-skill-filter="concepts" role="tab" aria-selected="false">Core &amp; Databases</button>
+                </div>
                 <div class="skills-grid">
-                    <div class="skill-category glass-card">
-                        <h3>Languages</h3>
+                    <div class="skill-category glass-card" data-skill-category="languages">
+                        <h3>Programming Languages</h3>
                         <div class="skill-tags">
-                            <span>C++</span><span>Python</span><span>JavaScript</span><span>TypeScript</span><span>SQL</span><span>HTML/CSS</span>
+                            <span>Python</span><span>C++</span><span>C</span><span>JavaScript</span><span>TypeScript</span><span>SQL</span><span>HTML5</span><span>CSS3</span>
                         </div>
                     </div>
-                    <div class="skill-category glass-card">
-                        <h3>Frameworks & Libraries</h3>
+                    <div class="skill-category glass-card" data-skill-category="frameworks">
+                        <h3>Frameworks, Libraries &amp; AI</h3>
                         <div class="skill-tags">
-                            <span>React.js</span><span>Next.js</span><span>Node.js</span><span>Express.js</span><span>FastAPI</span><span>Tailwind CSS</span>
+                            <span>React.js</span><span>Next.js 16</span><span>Node.js</span><span>Express.js</span><span>Prisma ORM</span><span>Tailwind CSS</span><span>OpenCV</span><span>MediaPipe</span><span>Groq LLM</span><span>Google Gemini API</span>
                         </div>
                     </div>
-                    <div class="skill-category glass-card">
-                        <h3>Databases & Cloud</h3>
+                    <div class="skill-category glass-card" data-skill-category="tools">
+                        <h3>Developer Tools &amp; Cloud</h3>
                         <div class="skill-tags">
-                            <span>PostgreSQL</span><span>MySQL</span><span>MongoDB</span><span>Supabase</span><span>AWS</span>
+                            <span>Git &amp; GitHub</span><span>Docker</span><span>AWS (EC2, S3)</span><span>Vercel</span><span>Render</span><span>Postman</span><span>WebRTC</span><span>Inngest</span><span>Arcjet</span><span>Vonage SDK</span>
                         </div>
                     </div>
-                    <div class="skill-category glass-card">
-                        <h3>Tools & Others</h3>
+                    <div class="skill-category glass-card" data-skill-category="concepts">
+                        <h3>Databases &amp; Core Concepts</h3>
                         <div class="skill-tags">
-                            <span>Git/GitHub</span><span>Docker</span><span>Socket.IO</span><span>Kafka</span><span>Redis</span>
+                            <span>PostgreSQL</span><span>MongoDB</span><span>Redis</span><span>Neon Postgres</span><span>SQLite</span><span>Microservices</span><span>RESTful APIs</span><span>System Design</span><span>OOP</span><span>DBMS</span>
                         </div>
                     </div>
                 </div>
