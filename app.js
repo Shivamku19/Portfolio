@@ -90,4 +90,47 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         });
     }
+
+    // Hero typing animation for developer roles
+    const typedRole = document.getElementById('typed-role');
+    if (typedRole) {
+        const roles = [
+            'Full Stack Developer',
+            'AI & LLM Platform Builder',
+            'Competitive Programmer',
+            'Software Engineer'
+        ];
+        const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if (!reducedMotion) {
+            let roleIndex = 0;
+            let charIndex = roles[0].length;
+            let isDeleting = true;
+
+            const typeLoop = () => {
+                const current = roles[roleIndex];
+                if (isDeleting) {
+                    charIndex -= 1;
+                    typedRole.textContent = current.slice(0, charIndex);
+                    if (charIndex === 0) {
+                        isDeleting = false;
+                        roleIndex = (roleIndex + 1) % roles.length;
+                        setTimeout(typeLoop, 320);
+                        return;
+                    }
+                    setTimeout(typeLoop, 45);
+                } else {
+                    charIndex += 1;
+                    typedRole.textContent = current.slice(0, charIndex);
+                    if (charIndex === current.length) {
+                        isDeleting = true;
+                        setTimeout(typeLoop, 1800);
+                        return;
+                    }
+                    setTimeout(typeLoop, 80);
+                }
+            };
+
+            setTimeout(typeLoop, 1600);
+        }
+    }
 });
