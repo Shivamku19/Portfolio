@@ -539,6 +539,64 @@ h1, h2, h3, h4 {
     color: var(--text-muted);
 }
 
+.hero-avatar-row {
+    display: flex;
+    align-items: center;
+    gap: 1.1rem;
+    padding: 1.25rem 1.5rem 0.9rem;
+    border-bottom: 1px dashed var(--border-color);
+}
+
+.hero-avatar-wrap {
+    width: 76px;
+    height: 76px;
+    border-radius: 50%;
+    padding: 3px;
+    background: var(--gradient-accent);
+    flex-shrink: 0;
+    box-shadow: 0 8px 20px -6px rgba(37, 99, 235, 0.45);
+}
+
+.hero-avatar {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center 15%;
+    display: block;
+    background: var(--bg-elevated);
+    border: 2px solid var(--bg-card);
+}
+
+.hero-avatar-meta {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+}
+
+.hero-avatar-meta strong {
+    font-family: var(--font-heading);
+    font-size: 1.12rem;
+    color: var(--text-main);
+}
+
+.hero-avatar-meta span {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+.avatar-tag {
+    display: inline-block;
+    width: fit-content;
+    margin-top: 0.2rem;
+    padding: 0.15rem 0.6rem;
+    border-radius: var(--radius-pill);
+    background: var(--primary-soft);
+    color: var(--primary) !important;
+    font-size: 0.74rem !important;
+    font-weight: 600;
+}
+
 .terminal-code {
     padding: 1.4rem 1.5rem;
     font-family: var(--font-mono);
