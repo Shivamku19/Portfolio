@@ -437,6 +437,26 @@
         </div>
     </footer>
 
+    <!-- Project Detail Modal -->
+    <div class="modal-overlay" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-project-title" hidden>
+        <div class="modal-dialog glass-card">
+            <button type="button" class="modal-close" id="project-modal-close" aria-label="Close project details">&times;</button>
+            <div class="modal-header">
+                <span class="project-badge" id="modal-project-badge">Featured</span>
+                <span class="project-date" id="modal-project-date"></span>
+            </div>
+            <h3 id="modal-project-title"></h3>
+            <p class="modal-summary" id="modal-project-summary"></p>
+            <h4 class="modal-section-label">Key Engineering Highlights</h4>
+            <ul class="timeline-bullets" id="modal-project-highlights"></ul>
+            <div class="project-tech" id="modal-project-tech"></div>
+            <div class="modal-actions">
+                <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary" id="modal-project-github">View on GitHub</a>
+                <button type="button" class="btn btn-secondary" id="project-modal-done">Close</button>
+            </div>
+        </div>
+    </div>
+
     <script src="app.js"></script>
 </body>
 </html>
