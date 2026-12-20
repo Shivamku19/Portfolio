@@ -446,28 +446,32 @@ img { display: block; max-width: 100%; }
 .project-thumb {
     aspect-ratio: 16 / 9;
     overflow: hidden;
-    background: #111;
+    background: #0d0d0d;
     border-bottom: 1px solid var(--line);
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 .project-img {
     width: 100%;
     height: 100%;
-    object-fit: cover;
-    object-position: top center;
-    transition: transform 0.4s var(--ease);
+    object-fit: contain;
+    object-position: center;
+    background: #0d0d0d;
+    transition: opacity 0.25s ease;
 }
 
 .project-img-crop-bottom {
-    transform: scale(1.07) translateY(2%);
-    transform-origin: top center;
+    object-fit: contain;
+    object-position: center;
+    transform: none;
 }
 
-.project-card:hover .project-img {
-    transform: scale(1.04);
-}
+.project-card:hover .project-img,
 .project-card:hover .project-img-crop-bottom {
-    transform: scale(1.1) translateY(2%);
+    transform: none;
+    opacity: 0.96;
 }
 
 .project-thumb-gym {
@@ -662,8 +666,27 @@ img { display: block; max-width: 100%; }
 }
 .cert-card:hover .cert-thumb { border-color: var(--accent); }
 
-.cert-thumb img { width: 100%; height: 100%; object-fit: cover; }
-.cert-thumb-contain img { object-fit: contain; padding: 8px; background: #141210; }
+.cert-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    background: #141210;
+    padding: 6px;
+}
+
+.cert-thumb-contain img {
+    object-fit: contain;
+    padding: 6px;
+    background: #141210;
+}
+
+.cert-links {
+    display: flex;
+    gap: 14px;
+    margin-top: 6px;
+    font-size: 12.5px;
+    font-weight: 500;
+}
 
 .cert-pdf {
     padding: 16px;
