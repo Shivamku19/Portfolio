@@ -336,4 +336,69 @@ document.addEventListener('DOMContentLoaded', () => {
             if (e.key === 'Escape' && !lightboxModal.hidden) closeLightbox();
         });
     }
+
+    // Toast Notification helper
+    const showToast = (message) => {
+        let toast = document.getElementById('toast-banner');
+        if (!toast) {
+            toast = document.createElement('div');
+            toast.id = 'toast-banner';
+            toast.className = 'toast';
+            toast.setAttribute('role', 'status');
+            toast.setAttribute('aria-live', 'polite');
+            document.body.appendChild(toast);
+        }
+        toast.textContent = message;
+        toast.classList.add('show');
+        clearTimeout(showToast._timer);
+        showToast._timer = setTimeout(() => {
+            toast.classList.remove('show');
+        }, 2400);
+    };
+
+    // One-click copy for email & phone
+    document.querySelectorAll('[data-copy]').forEach(btn => {
+        btn.addEventListener('click', async () => {
+            const text = btn.dataset.copy;
+            try {
+                await navigator.clipboard.writeText(text);
+                showToast(`Copied ${text}`);
+            } catch {
+                showToast(`Copy: ${text}`);
+            }
+        });
+    });
+
+    // Contact form validation & mailto handoff
+    const contactForm = document.getElementById('contact-form');
+    const formStatus = document.getElementById('form-status');
+
+    if (contactForm && formStatus) {
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const name = document.getElementById('contact-name').value.trim();
+            const email = document.getElementById('contact-email').value.trim();
+            const message = document.getElementById('contact-message').value.trim();
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+            if (!name || !email || !message) {
+                formStatus.textContent = 'Please fill in all fields before sending.';
+                formStatus.className = 'form-status error';
+                return;
+            }
+            if (!emailRegex.test(email)) {
+                formStatus.textContent = 'Please enter a valid email address.';
+                formStatus.className = 'form-status error';
+                return;
+            }
+
+            const subject = encodeURIComponent(`Portfolio Inquiry from ${name}`);
+            const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\n${message}`);
+            window.location.href = `mailto:shivamgzp612005@gmail.com?subject=${subject}&body=${body}`;
+            formStatus.textContent = 'Opening your email client with the message pre-filled!';
+            formStatus.className = 'form-status success';
+            showToast('Message ready in email client');
+            contactForm.reset();
+        });
+    }
 });
