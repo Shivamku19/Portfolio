@@ -1,816 +1,286 @@
 <!DOCTYPE html>
-<html lang="en" data-motion="on">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Shivam Kumar | Full-Stack Engineer &amp; AI Builder</title>
-    <meta name="description" content="Editorial portfolio of Shivam Kumar — Full-Stack Engineer, AI Systems Builder, and B.Tech CSE student at IIIT Bhagalpur. Explore projects, engineering craft, credentials, and journey.">
-    <meta name="keywords" content="Shivam Kumar, Full Stack Developer, AI Engineer, IIIT Bhagalpur, Next.js, Node.js, PostgreSQL, Portfolio">
-    <meta name="author" content="Shivam Kumar">
+    <title>Shivam Kumar | Full-Stack Developer</title>
+    <meta name="description" content="Portfolio of Shivam Kumar — Full-Stack Developer and B.Tech CSE student at IIIT Bhagalpur building web applications, AI tools, and solving algorithmic problems.">
     <meta name="theme-color" content="#030303">
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="Shivam Kumar | Full-Stack Engineer &amp; AI Builder">
-    <meta property="og:description" content="Full-Stack Developer &amp; AI Builder at IIIT Bhagalpur. Code is the starting point. Impact is the point.">
-    <meta property="og:url" content="https://github.com/Shivamku19/Portfolio">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Shivam Kumar | Full-Stack Engineer &amp; AI Builder">
-    <meta name="twitter:description" content="Explore selected engineering work, verified credentials, and journey of Shivam Kumar.">
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0b0b' stroke='%23ff8c59' stroke-width='3'/%3E%3Ctext x='50%25' y='57%25' text-anchor='middle' fill='%23f1eee8' font-family='Georgia,serif' font-style='italic' font-size='28'%3ESK%3C/text%3E%3C/svg%3E">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300..700;1,9..40,300..500&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="index.css">
 </head>
 <body>
-    <a href="#main-content" class="skip-link">Skip to main content</a>
-
-    <!-- Fixed Scene Backdrop & Top Scroll Progress -->
-    <div class="scene-backdrop" aria-hidden="true"></div>
+    <a href="#main-content" class="skip-link">Skip to content</a>
     <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
 
-    <!-- Floating Glass Navigation -->
+    <!-- Clean Floating Navbar -->
     <header class="floating-nav" id="floating-nav">
         <div class="nav-inner">
-            <a href="#top" class="brand-mark" aria-label="Shivam Kumar Home">Shivam Kumar</a>
+            <a href="#top" class="brand-mark">Shivam Kumar</a>
 
-            <nav class="nav-links-desktop" aria-label="Primary navigation">
-                <a href="#work" class="nav-link" data-scramble>Work</a>
-                <a href="#about" class="nav-link" data-scramble>About</a>
-                <a href="#credentials" class="nav-link" data-scramble>Credentials</a>
-                <a href="#journey" class="nav-link" data-scramble>Journey</a>
+            <nav class="nav-links" aria-label="Primary">
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#experience">Experience</a>
+                <a href="#certificates">Certificates</a>
             </nav>
 
             <div class="nav-right">
-                <a href="#contact" class="nav-cta-pill">
-                    <span>Let's talk</span>
-                    <span aria-hidden="true">↗</span>
-                </a>
-                <button type="button" class="nav-menu-btn" id="nav-menu-btn" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Open menu">
-                    <span class="menu-label">Menu</span>
-                    <span class="menu-icon" aria-hidden="true">≡</span>
-                </button>
+                <a href="#contact" class="nav-cta">Contact ↗</a>
+                <button type="button" class="nav-menu-btn" id="nav-menu-btn" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Toggle menu">Menu</button>
             </div>
         </div>
 
-        <!-- Mobile Floating Dropdown Drawer -->
         <div class="mobile-drawer" id="mobile-drawer" hidden>
-            <a href="#work" class="mobile-link"><span>Work</span><span aria-hidden="true">↗</span></a>
-            <a href="#about" class="mobile-link"><span>About</span><span aria-hidden="true">↗</span></a>
-            <a href="#credentials" class="mobile-link"><span>Credentials</span><span aria-hidden="true">↗</span></a>
-            <a href="#journey" class="mobile-link"><span>Journey</span><span aria-hidden="true">↗</span></a>
-            <a href="#contact" class="mobile-cta-btn">Let's talk ↗</a>
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#experience">Experience</a>
+            <a href="#certificates">Certificates</a>
+            <a href="#contact" class="mobile-cta">Contact ↗</a>
         </div>
     </header>
 
     <main id="main-content">
-        <!-- 1. HERO -->
+        <!-- 1. COMPACT HERO -->
         <section id="top" class="hero">
-            <div class="hero-grid-lines" aria-hidden="true"></div>
-            <div class="hero-portrait-stage" aria-hidden="true">
-                <div class="hero-portrait-glow"></div>
-                <img src="assets/images/shivam-profile.jpg" alt="" class="hero-portrait-img">
-                <div class="hero-portrait-vignette"></div>
-            </div>
-
-            <div class="hero-frame">
-                <div class="hero-topbar">
-                    <div class="hero-status">
+            <div class="hero-glow" aria-hidden="true"></div>
+            <div class="container hero-grid">
+                <div class="hero-text">
+                    <div class="status-pill">
                         <span class="live-dot" aria-hidden="true"></span>
-                        <span class="mono-label">ENGINEER. BUILDER. PROBLEM SOLVER.</span>
+                        <span>Open to SWE &amp; Full-Stack Roles</span>
                     </div>
-                    <span class="mono-label hero-location">BASED IN INDIA · THINKING BEYOND</span>
+                    <h1 class="hero-title">Shivam <em>Kumar</em></h1>
+                    <p class="hero-desc">
+                        Full-Stack Developer &amp; B.Tech CSE student at <strong>IIIT Bhagalpur</strong>. I build fast web apps, AI-powered tools, and solve tough algorithmic problems.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn-primary">View Projects ↓</a>
+                        <a href="#contact" class="btn-secondary">Get in Touch ↗</a>
+                    </div>
+                    <div class="hero-links">
+                        <a href="https://github.com/Shivamku19" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                        <a href="https://linkedin.com/in/shivamku19" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+                        <a href="https://leetcode.com/u/BOTUSER01/" target="_blank" rel="noopener noreferrer">LeetCode ↗</a>
+                        <a href="https://www.codechef.com/users/bottuser" target="_blank" rel="noopener noreferrer">CodeChef ↗</a>
+                        <a href="https://codolio.com/profile/Botuser" target="_blank" rel="noopener noreferrer">Codolio ↗</a>
+                    </div>
+                </div>
+                <div class="hero-photo-wrap">
+                    <img src="assets/images/shivam-profile.jpg" alt="Shivam Kumar" class="hero-photo">
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. COMPACT STATS STRIP -->
+        <section class="stats-strip" aria-label="Coding highlights">
+            <div class="container stats-grid">
+                <a href="https://codolio.com/profile/Botuser" target="_blank" rel="noopener noreferrer" class="stat-item">
+                    <strong>1000<span>+</span></strong>
+                    <span>DSA Problems · Codolio ↗</span>
+                </a>
+                <a href="https://leetcode.com/u/BOTUSER01/" target="_blank" rel="noopener noreferrer" class="stat-item">
+                    <strong>1751</strong>
+                    <span>LeetCode Max · 400+ Solved ↗</span>
+                </a>
+                <a href="https://www.codechef.com/users/bottuser" target="_blank" rel="noopener noreferrer" class="stat-item">
+                    <strong>1596</strong>
+                    <span>CodeChef Max · Top 20% ↗</span>
+                </a>
+                <a href="#experience" class="stat-item">
+                    <strong>Top 5</strong>
+                    <span>Hactopia Finalist · 60+ Teams ↗</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- 3. ABOUT & SKILLS (Combined for simplicity) -->
+        <section id="about" class="section">
+            <div class="container two-col">
+                <div>
+                    <span class="eyebrow">01 / About</span>
+                    <h2 class="section-title">Building clean, <em>reliable</em> software.</h2>
+                    <p class="body-text">
+                        I'm a Computer Science undergraduate at <strong>IIIT Bhagalpur (2023–2027)</strong> with a <strong>7.73 / 10 CGPA</strong>. I enjoy working end-to-end — from responsive React &amp; Next.js interfaces to backend APIs, PostgreSQL databases, Stripe payments, and AI workflows.
+                    </p>
+                    <p class="body-text">
+                        In summer 2025, I interned as a Full Stack Developer at <strong>TIP2TRIP LLP</strong>, building role-based dashboards and optimizing core booking APIs.
+                    </p>
                 </div>
 
-                <div class="hero-middle">
-                    <aside class="hero-rail" aria-hidden="true">
-                        <span class="mono-label rail-index">01 / PRESENCE</span>
-                        <span class="accent-plus">+</span>
-                        <ul class="rail-list mono-label">
-                            <li>ENGINEERING</li>
-                            <li>AI SYSTEMS</li>
-                            <li>PROBLEM SOLVING</li>
+                <div class="skills-box">
+                    <div class="skill-group">
+                        <h3>Languages</h3>
+                        <p>C++, Python, JavaScript, TypeScript, C, SQL, HTML/CSS</p>
+                    </div>
+                    <div class="skill-group">
+                        <h3>Web &amp; AI</h3>
+                        <p>React.js, Next.js 16, Node.js, Express, Prisma, Tailwind CSS, Gemini API, Groq LLM, OpenCV, MediaPipe</p>
+                    </div>
+                    <div class="skill-group">
+                        <h3>Databases &amp; Tools</h3>
+                        <p>PostgreSQL, MongoDB, Redis, SQLite, WebRTC, Inngest, Arcjet, Docker, AWS (EC2, S3), Git</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. PROJECTS (Compact 2×2 Grid with REAL Homepage Screenshots) -->
+        <section id="projects" class="section section-alt">
+            <div class="container">
+                <div class="section-head">
+                    <div>
+                        <span class="eyebrow">02 / Selected Work</span>
+                        <h2 class="section-title">Featured <em>Projects</em></h2>
+                    </div>
+                    <p class="section-sub">Click any project to read full details, or jump straight to the live app.</p>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- 1. Welth -->
+                    <article class="project-card" data-open-case="welth" tabindex="0" role="button" aria-label="Read Welth details">
+                        <div class="project-thumb">
+                            <img src="assets/images/project-welth.png" alt="Welth finance dashboard homepage" class="project-img project-img-crop-bottom" loading="lazy">
+                        </div>
+                        <div class="project-body">
+                            <div class="project-top-row">
+                                <span class="project-tag">Fintech · AI</span>
+                                <span class="project-date">2026</span>
+                            </div>
+                            <h3>Welth</h3>
+                            <p>Automated finance manager in Next.js 16 with Gemini AI categorization, Recharts dashboards (90+ Lighthouse), and Inngest cron jobs.</p>
+                            <div class="project-actions">
+                                <a href="https://mywelth.vercel.app/" target="_blank" rel="noopener noreferrer" class="link-accent" onclick="event.stopPropagation()">Live Demo ↗</a>
+                                <a href="https://github.com/Shivamku19/Welth" target="_blank" rel="noopener noreferrer" class="link-muted" onclick="event.stopPropagation()">GitHub ↗</a>
+                                <span class="link-details">Details →</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 2. CareConnect -->
+                    <article class="project-card" data-open-case="careconnect" tabindex="0" role="button" aria-label="Read CareConnect details">
+                        <div class="project-thumb">
+                            <img src="assets/images/project-careconnect.jpg" alt="CareConnect telehealth platform homepage" class="project-img" loading="lazy">
+                        </div>
+                        <div class="project-body">
+                            <div class="project-top-row">
+                                <span class="project-tag">Telehealth · WebRTC</span>
+                                <span class="project-date">2026</span>
+                            </div>
+                            <h3>CareConnect</h3>
+                            <p>Telemedicine platform with Clerk RBAC (3 dashboards), 25+ Server Actions, atomic Prisma credit bookings, and Vonage video calls.</p>
+                            <div class="project-actions">
+                                <a href="https://mycareconnect.vercel.app/" target="_blank" rel="noopener noreferrer" class="link-accent" onclick="event.stopPropagation()">Live Demo ↗</a>
+                                <a href="https://github.com/Shivamku19/CareConnect" target="_blank" rel="noopener noreferrer" class="link-muted" onclick="event.stopPropagation()">GitHub ↗</a>
+                                <span class="link-details">Details →</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 3. Thinkmate -->
+                    <article class="project-card" data-open-case="thinkmate" tabindex="0" role="button" aria-label="Read Thinkmate details">
+                        <div class="project-thumb">
+                            <img src="assets/images/project-thinkmate.png" alt="Thinkmate conversational AI homepage" class="project-img" loading="lazy">
+                        </div>
+                        <div class="project-body">
+                            <div class="project-top-row">
+                                <span class="project-tag">AI SaaS · MERN</span>
+                                <span class="project-date">2026</span>
+                            </div>
+                            <h3>Thinkmate</h3>
+                            <p>Conversational AI workspace powered by OpenAI with JWT authentication, credit tiers, Stripe billing, and ImageKit media delivery.</p>
+                            <div class="project-actions">
+                                <a href="https://mythinkmate.vercel.app/" target="_blank" rel="noopener noreferrer" class="link-accent" onclick="event.stopPropagation()">Live Demo ↗</a>
+                                <a href="https://github.com/Shivamku19/Thinkmate" target="_blank" rel="noopener noreferrer" class="link-muted" onclick="event.stopPropagation()">GitHub ↗</a>
+                                <span class="link-details">Details →</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 4. Realtime-AI-GYM Trainer -->
+                    <article class="project-card" data-open-case="aigym" tabindex="0" role="button" aria-label="Read Realtime-AI-GYM Trainer details">
+                        <div class="project-thumb project-thumb-gym">
+                            <svg viewBox="0 0 120 100" class="gym-svg" aria-hidden="true">
+                                <circle cx="60" cy="20" r="8"/>
+                                <line x1="60" y1="28" x2="60" y2="62"/>
+                                <line x1="60" y1="37" x2="36" y2="49"/>
+                                <line x1="36" y1="49" x2="29" y2="33"/>
+                                <line x1="60" y1="37" x2="84" y2="49"/>
+                                <line x1="84" y1="49" x2="91" y2="33"/>
+                                <line x1="60" y1="62" x2="44" y2="90"/>
+                                <line x1="60" y1="62" x2="76" y2="90"/>
+                                <circle cx="36" cy="49" r="3" class="joint"/>
+                                <circle cx="84" cy="49" r="3" class="joint"/>
+                            </svg>
+                            <span class="gym-label">MediaPipe · OpenCV · Groq LLaMA 3.3</span>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-top-row">
+                                <span class="project-tag">Computer Vision · AI</span>
+                                <span class="project-date">Present</span>
+                            </div>
+                            <h3>Realtime-AI-GYM Trainer</h3>
+                            <p>Real-time pose detection and rep counting across 5 exercises with Groq LLM voice coaching (gTTS), WebRTC webcam stream, and SQLite logs.</p>
+                            <div class="project-actions">
+                                <a href="https://github.com/Shivamku19/Realtime-AI-Gym-Trainer" target="_blank" rel="noopener noreferrer" class="link-accent" onclick="event.stopPropagation()">GitHub ↗</a>
+                                <span class="link-details">Details →</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. EXPERIENCE, EDUCATION & HACKATHONS (Clean Side-by-Side) -->
+        <section id="experience" class="section">
+            <div class="container two-col">
+                <div>
+                    <span class="eyebrow">03 / Experience &amp; Wins</span>
+                    <h2 class="section-title">Work &amp; <em>Hackathons</em></h2>
+
+                    <div class="entry-card">
+                        <div class="entry-meta">
+                            <span class="entry-date">May – July 2025</span>
+                            <span class="entry-place">Remote · Internship</span>
+                        </div>
+                        <h3>Full Stack Developer Intern — TIP2TRIP LLP</h3>
+                        <ul>
+                            <li>Built role-specific dashboards (Travelers, Agents, Admin) with React, Tailwind CSS, and JWT auth.</li>
+                            <li>Optimized 10+ REST API endpoints using Node.js, Express, and Prisma ORM.</li>
+                            <li>Integrated Stripe payments with webhook verification and automated confirmations.</li>
                         </ul>
-                    </aside>
+                    </div>
 
-                    <div class="hero-center">
-                        <p class="hero-kicker mono-label">A HUMAN PERSPECTIVE ON ENGINEERING</p>
-                        <h1 class="hero-title">
-                            <span class="hero-first">Shivam</span>
-                            <em class="hero-last">Kumar</em>
-                        </h1>
-                        <p class="hero-subtitle">
-                            Full-stack engineer &amp; B.Tech CSE student at IIIT Bhagalpur building reliable software, real-time systems, and practical AI products.
-                        </p>
-                        <div class="hero-actions">
-                            <a href="#work" class="pill-cta">
-                                <span>Explore my work</span>
-                                <span aria-hidden="true">↓</span>
-                            </a>
-                            <a href="#contact" class="underline-link">
-                                <span>Start a conversation</span>
-                                <span aria-hidden="true">↗</span>
-                            </a>
+                    <div class="entry-card">
+                        <div class="entry-meta">
+                            <span class="entry-date">Jan 2026 &amp; Sep 2025</span>
                         </div>
+                        <h3>Hackathons</h3>
+                        <ul>
+                            <li><strong>Hactopia Hackathon:</strong> Top 5 Finalist among 60+ teams (Jan 2026).</li>
+                            <li><strong>Smart India Hackathon (SIH):</strong> Shortlisted among 60+ teams with a blockchain Tourist Safety System (Sep 2025).</li>
+                            <li><strong>CodeChef Starters 146:</strong> Global Rank 1336 out of 20,000+ participants.</li>
+                        </ul>
                     </div>
                 </div>
 
-                <div class="hero-bottombar">
-                    <a href="#about" class="scroll-cue mono-label">
-                        <span class="scroll-line" aria-hidden="true"></span>
-                        <span>SCROLL TO DISCOVER ↓</span>
-                    </a>
-                    <span class="mono-label hide-mobile">BUILDING &amp; SHIPPING SINCE 2023</span>
-                    <a href="#impact" class="mono-label hero-bottom-link">AN ONGOING EXPLORATION ↗</a>
-                </div>
-            </div>
-        </section>
+                <div>
+                    <span class="eyebrow">Education</span>
+                    <h2 class="section-title">Academic <em>Background</em></h2>
 
-        <!-- 2. PROOF STRIP -->
-        <section class="proof-strip" aria-label="Key milestones">
-            <div class="proof-grid">
-                <a href="https://codolio.com/profile/Botuser" target="_blank" rel="noopener noreferrer" class="proof-cell proof-link">
-                    <span class="proof-num">1000<em class="accent-mark">+</em></span>
-                    <span class="proof-label mono-label">DSA PROBLEMS · CODOLIO ↗</span>
-                </a>
-                <a href="https://leetcode.com/u/BOTUSER01/" target="_blank" rel="noopener noreferrer" class="proof-cell proof-link">
-                    <span class="proof-num">1751</span>
-                    <span class="proof-label mono-label">LEETCODE MAX · 400+ SOLVED ↗</span>
-                </a>
-                <a href="https://www.codechef.com/users/bottuser" target="_blank" rel="noopener noreferrer" class="proof-cell proof-link">
-                    <span class="proof-num">1596</span>
-                    <span class="proof-label mono-label">CODECHEF MAX · TOP 20% ↗</span>
-                </a>
-                <a href="#impact" class="proof-cell proof-cta">
-                    <span class="mono-label">THE WORK.</span>
-                    <span class="proof-cta-main">The real-world impact. <em class="accent-mark">↗</em></span>
-                </a>
-            </div>
-        </section>
-
-        <!-- 3. ABOUT / PERSPECTIVE -->
-        <section id="about" class="editorial-section about-section">
-            <div class="section-topline">
-                <span class="mono-label">01 / THE PERSON BEHIND THE WORK</span>
-                <span class="mono-label">A CONNECTED PERSPECTIVE</span>
-            </div>
-
-            <div class="about-grid">
-                <!-- Left: Interactive Signal Explorer -->
-                <div class="signal-explorer" data-explorer="about">
-                    <div class="signal-head">
-                        <span class="mono-label">THREE DISCIPLINES. ONE PERSPECTIVE.</span>
-                        <span class="mono-label signal-counter" data-explorer-counter>01 / 03</span>
-                    </div>
-                    <div class="signal-tabs" role="tablist" aria-label="Perspective lenses">
-                        <button type="button" class="signal-tab active" data-lens="build" role="tab" aria-selected="true">Build</button>
-                        <button type="button" class="signal-tab" data-lens="solve" role="tab" aria-selected="false">Solve</button>
-                        <button type="button" class="signal-tab" data-lens="ship" role="tab" aria-selected="false">Ship</button>
-                    </div>
-                    <div class="signal-visual">
-                        <canvas id="signal-canvas-about" width="520" height="240" aria-label="Animated engineering wave visualization"></canvas>
-                    </div>
-                    <div class="signal-footer">
-                        <div>
-                            <p class="signal-caption" data-explorer-caption>Give an idea structure.</p>
-                            <p class="signal-desc" data-explorer-desc>End-to-end architecture with Next.js 16, Prisma ORM, PostgreSQL, and clean RESTful services.</p>
+                    <div class="entry-card">
+                        <div class="entry-meta">
+                            <span class="entry-date">Sep 2023 – Jun 2027</span>
+                            <span class="entry-badge">CGPA: 7.73 / 10</span>
                         </div>
-                        <a href="#work" class="underline-link mono-link" data-explorer-link>Explore the products ↗</a>
-                    </div>
-                </div>
-
-                <!-- Right: Editorial Story -->
-                <div class="about-copy">
-                    <h2 class="display-h2">
-                        Technology is the starting point.
-                        <em class="display-italic">People are the point.</em>
-                    </h2>
-                    <p class="lead-copy">
-                        I'm Shivam Kumar — a B.Tech Computer Science student at the <strong>Indian Institute of Information Technology, Bhagalpur</strong> (2023–2027, CGPA 7.73 / 10).
-                    </p>
-                    <p class="body-copy">
-                        My work sits at the intersection of <strong>Full-Stack Engineering</strong>, <strong>AI integration</strong>, and <strong>algorithmic problem solving</strong>. Whether architecting atomic credit transactions for a telehealth platform, automating personal finance with Google Gemini and Inngest, or tuning joint-angle detection for a real-time AI gym coach, I care deeply about software that feels fast, clear, and dependable.
-                    </p>
-                    <p class="body-copy">
-                        During my internship at <strong>TIP2TRIP LLP</strong>, I built role-specific dashboards, optimized 10+ REST API endpoints, and shipped end-to-end Stripe payment webhooks.
-                    </p>
-                    <div class="about-link-row">
-                        <a href="#journey" class="underline-link">Read my journey ↗</a>
-                        <a href="https://github.com/Shivamku19" target="_blank" rel="noopener noreferrer" class="underline-link subtle-link">GitHub ↗</a>
-                        <a href="https://linkedin.com/in/shivamku19" target="_blank" rel="noopener noreferrer" class="underline-link subtle-link">LinkedIn ↗</a>
-                        <a href="https://leetcode.com/u/BOTUSER01/" target="_blank" rel="noopener noreferrer" class="underline-link subtle-link">LeetCode ↗</a>
-                        <a href="https://www.codechef.com/users/bottuser" target="_blank" rel="noopener noreferrer" class="underline-link subtle-link">CodeChef ↗</a>
-                        <a href="https://codolio.com/profile/Botuser" target="_blank" rel="noopener noreferrer" class="underline-link subtle-link">Codolio ↗</a>
-                    </div>
-                    <div class="identity-tags mono-label">
-                        <span>ENGINEERING MIND.</span>
-                        <span>PROBLEM SOLVER'S DISCIPLINE.</span>
-                        <span>BUILDER'S AMBITION.</span>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- 4. SELECTED WORK (First-Page Browser Mockup Previews) -->
-        <section id="work" class="editorial-section selected-work">
-            <div class="section-topline">
-                <span class="mono-label">02 / SELECTED WORK</span>
-                <span class="mono-label">BUILT. SHIPPED. PUT INTO THE WORLD.</span>
-            </div>
-
-            <div class="work-intro">
-                <h2 class="display-h2">
-                    Ideas are a start.
-                    <em class="display-italic">This is the work.</em>
-                </h2>
-                <p class="body-copy work-intro-note">
-                    First-page interface previews and full engineering case studies for my flagship full-stack, AI, and real-time projects. Click any project to inspect its architecture.
-                </p>
-            </div>
-
-            <div class="work-gallery">
-                <!-- 01 WELTH (Full-width featured browser mockup) -->
-                <article class="work-card work-card-featured" data-open-case="welth" tabindex="0" role="button" aria-label="Open Welth case study">
-                    <div class="browser-frame">
-                        <div class="browser-bar">
-                            <div class="browser-dots" aria-hidden="true"><span></span><span></span><span></span></div>
-                            <a href="https://mywelth.vercel.app/" target="_blank" rel="noopener noreferrer" class="browser-url mono-label" onclick="event.stopPropagation()">mywelth.vercel.app ↗</a>
-                            <span class="browser-stack mono-label">NEXT.JS 16 · GEMINI AI · INNGEST</span>
-                        </div>
-                        <div class="mock-page mock-welth">
-                            <div class="mock-welth-nav">
-                                <span class="mock-brand">welth<em class="mock-accent">.</em></span>
-                                <div class="mock-nav-links"><span>Dashboard</span><span>Accounts</span><span>Budgets</span><span>Reports</span></div>
-                                <span class="mock-pill-btn">+ Add Transaction</span>
-                            </div>
-                            <div class="mock-welth-body">
-                                <div class="mock-welth-hero">
-                                    <span class="mock-eyebrow">AI-POWERED PERSONAL FINANCE</span>
-                                    <h4>Manage your wealth with <em>intelligent</em> automation.</h4>
-                                    <p>Real-time Recharts analytics, 100% automated Gemini transaction categorization, and scheduled Inngest cron digests.</p>
-                                    <div class="mock-kpi-row">
-                                        <div class="mock-kpi"><span>Net Balance</span><strong>₹4,82,910</strong><small class="up">+12.4%</small></div>
-                                        <div class="mock-kpi"><span>Monthly Spend</span><strong>₹38,420</strong><small class="neutral">64% budget</small></div>
-                                        <div class="mock-kpi"><span>Lighthouse</span><strong>90+</strong><small class="up">Core Web Vitals</small></div>
-                                    </div>
-                                </div>
-                                <div class="mock-welth-chart">
-                                    <div class="chart-head"><span>Cash Flow · Last 6 Months</span><span class="up">AI Categorized: 100%</span></div>
-                                    <div class="bar-chart" aria-hidden="true">
-                                        <span style="height:46%"></span>
-                                        <span style="height:68%"></span>
-                                        <span style="height:54%"></span>
-                                        <span style="height:82%"></span>
-                                        <span style="height:71%"></span>
-                                        <span style="height:94%" class="bar-active"></span>
-                                    </div>
-                                    <div class="chart-tags"><span>Income</span><span>Investments</span><span>Recurring</span><span>Bills</span></div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="work-card-meta">
-                        <div>
-                            <span class="mono-label work-index">01 / FINTECH &amp; AI PLATFORM · JUL–AUG 2026</span>
-                            <h3 class="work-title">Welth — Automated Finance Management</h3>
-                            <p class="work-summary">Serverless Next.js 16 platform with 10+ Server Actions, Prisma ORM across 4 PostgreSQL models, Gemini AI categorization, Inngest cron workflows, and Arcjet protection.</p>
-                        </div>
-                        <div class="work-card-actions">
-                            <a href="https://mywelth.vercel.app/" target="_blank" rel="noopener noreferrer" class="mono-label work-live-link" onclick="event.stopPropagation()">Live ↗</a>
-                            <a href="https://github.com/Shivamku19/Welth" target="_blank" rel="noopener noreferrer" class="mono-label work-repo-link" onclick="event.stopPropagation()">GitHub ↗</a>
-                            <span class="circle-arrow" aria-hidden="true">↗</span>
-                        </div>
-                    </div>
-                </article>
-
-                <!-- 02 CARECONNECT -->
-                <article class="work-card" data-open-case="careconnect" tabindex="0" role="button" aria-label="Open CareConnect case study">
-                    <div class="browser-frame">
-                        <div class="browser-bar">
-                            <div class="browser-dots" aria-hidden="true"><span></span><span></span><span></span></div>
-                            <a href="https://mycareconnect.vercel.app/" target="_blank" rel="noopener noreferrer" class="browser-url mono-label" onclick="event.stopPropagation()">mycareconnect.vercel.app ↗</a>
-                        </div>
-                        <div class="mock-page mock-care">
-                            <div class="mock-care-nav">
-                                <span class="mock-brand">Care<strong>Connect</strong></span>
-                                <span class="mock-role-badge">Patient · Doctor · Admin</span>
-                            </div>
-                            <div class="mock-care-hero">
-                                <span class="mock-eyebrow teal">TELEHEALTH &amp; VIDEO CONSULTATION</span>
-                                <h4>Book verified doctors in <em>minutes</em>.</h4>
-                                <div class="mock-care-grid">
-                                    <div class="mock-video-box">
-                                        <span class="live-pill">● HD WebRTC</span>
-                                        <div class="video-avatar">DR</div>
-                                        <span class="video-caption">Vonage Consultation Room</span>
-                                    </div>
-                                    <div class="mock-slots">
-                                        <div class="slot-item active"><span>10:30 AM</span><small>2 Credits</small></div>
-                                        <div class="slot-item"><span>12:00 PM</span><small>2 Credits</small></div>
-                                        <div class="slot-item"><span>04:15 PM</span><small>Atomic TX</small></div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="work-card-meta">
-                        <div>
-                            <span class="mono-label work-index">02 / TELEHEALTH · JUL–AUG 2026</span>
-                            <h3 class="work-title">CareConnect</h3>
-                            <p class="work-summary">Clerk RBAC, 25+ Server Actions, 5 Postgres models on Neon, atomic credit transactions, and live Vonage WebRTC video calls.</p>
-                        </div>
-                        <div class="work-card-actions">
-                            <a href="https://mycareconnect.vercel.app/" target="_blank" rel="noopener noreferrer" class="mono-label work-live-link" onclick="event.stopPropagation()">Live ↗</a>
-                            <a href="https://github.com/Shivamku19/CareConnect" target="_blank" rel="noopener noreferrer" class="mono-label work-repo-link" onclick="event.stopPropagation()">GitHub ↗</a>
-                            <span class="circle-arrow" aria-hidden="true">↗</span>
-                        </div>
-                    </div>
-                </article>
-
-                <!-- 03 REALTIME-AI-GYM TRAINER -->
-                <article class="work-card" data-open-case="aigym" tabindex="0" role="button" aria-label="Open Realtime-AI-GYM Trainer case study">
-                    <div class="browser-frame">
-                        <div class="browser-bar">
-                            <div class="browser-dots" aria-hidden="true"><span></span><span></span><span></span></div>
-                            <a href="https://github.com/Shivamku19/Realtime-AI-Gym-Trainer" target="_blank" rel="noopener noreferrer" class="browser-url mono-label" onclick="event.stopPropagation()">github.com/Shivamku19/Realtime-AI-Gym-Trainer ↗</a>
-                        </div>
-                        <div class="mock-page mock-gym">
-                            <div class="mock-gym-top">
-                                <span class="mock-eyebrow orange">MEDIAPIPE · OPENCV · GROQ LLaMA 3.3</span>
-                                <span class="live-pill">● LIVE POSE</span>
-                            </div>
-                            <div class="mock-gym-body">
-                                <div class="pose-viewport" aria-hidden="true">
-                                    <svg viewBox="0 0 120 120" class="skeleton-svg">
-                                        <circle cx="60" cy="24" r="9"/>
-                                        <line x1="60" y1="33" x2="60" y2="70"/>
-                                        <line x1="60" y1="42" x2="34" y2="56"/>
-                                        <line x1="34" y1="56" x2="26" y2="38"/>
-                                        <line x1="60" y1="42" x2="86" y2="56"/>
-                                        <line x1="86" y1="56" x2="94" y2="38"/>
-                                        <line x1="60" y1="70" x2="42" y2="102"/>
-                                        <line x1="60" y1="70" x2="78" y2="102"/>
-                                        <circle cx="34" cy="56" r="3" class="joint"/>
-                                        <circle cx="86" cy="56" r="3" class="joint"/>
-                                        <circle cx="60" cy="42" r="3" class="joint"/>
-                                        <circle cx="60" cy="70" r="3" class="joint"/>
-                                    </svg>
-                                    <span class="angle-tag">Elbow: 88°</span>
-                                </div>
-                                <div class="gym-metrics">
-                                    <div class="gym-stat"><span>REPS</span><strong>12</strong></div>
-                                    <div class="gym-stat"><span>SET</span><strong>3 / 4</strong></div>
-                                    <div class="gym-voice">"Keep elbows tucked — great form!"</div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="work-card-meta">
-                        <div>
-                            <span class="mono-label work-index">03 / COMPUTER VISION AI · PRESENT</span>
-                            <h3 class="work-title">Realtime-AI-GYM Trainer</h3>
-                            <p class="work-summary">Real-time pose detection across 5 exercises with joint-angle rep counting, Groq LLM voice coaching (gTTS), WebRTC stream &amp; SQLite logs.</p>
-                        </div>
-                        <div class="work-card-actions">
-                            <a href="https://github.com/Shivamku19/Realtime-AI-Gym-Trainer" target="_blank" rel="noopener noreferrer" class="mono-label work-repo-link" onclick="event.stopPropagation()">GitHub ↗</a>
-                            <span class="circle-arrow" aria-hidden="true">↗</span>
-                        </div>
-                    </div>
-                </article>
-
-                <!-- 04 THINKMATE (Full-width second editorial showcase) -->
-                <article class="work-card work-card-featured" data-open-case="thinkmate" tabindex="0" role="button" aria-label="Open Thinkmate case study">
-                    <div class="browser-frame">
-                        <div class="browser-bar">
-                            <div class="browser-dots" aria-hidden="true"><span></span><span></span><span></span></div>
-                            <a href="https://mythinkmate.vercel.app/" target="_blank" rel="noopener noreferrer" class="browser-url mono-label" onclick="event.stopPropagation()">mythinkmate.vercel.app ↗</a>
-                            <span class="browser-stack mono-label">MERN · OPENAI · STRIPE · IMAGEKIT</span>
-                        </div>
-                        <div class="mock-page mock-thinkmate">
-                            <aside class="tm-sidebar" aria-hidden="true">
-                                <span class="mock-brand">Thinkmate<em class="mock-accent">.</em></span>
-                                <span class="tm-new">+ New Chat</span>
-                                <span class="tm-item active">System Design Review</span>
-                                <span class="tm-item">SQL Query Optimizer</span>
-                                <span class="tm-item">Resume Pitch Draft</span>
-                            </aside>
-                            <div class="tm-main">
-                                <span class="mock-eyebrow">OPENAI WORKSPACE · PRO TIER</span>
-                                <h4>Ask anything. Think <em>sharper</em>.</h4>
-                                <div class="tm-bubble user">Explain optimistic locking vs atomic Prisma transactions for credit booking.</div>
-                                <div class="tm-bubble ai">Wrap balance decrement and appointment creation inside <code>prisma.$transaction()</code> so concurrent requests never double-spend credits.</div>
-                                <div class="tm-input"><span>Type your prompt...</span><span class="tm-send">↑</span></div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="work-card-meta">
-                        <div>
-                            <span class="mono-label work-index">04 / AI SAAS · MERN STACK · 2026</span>
-                            <h3 class="work-title">Thinkmate — Conversational AI Workspace</h3>
-                            <p class="work-summary">Full-stack MERN conversational interface powered by OpenAI API, JWT authentication, Stripe premium subscriptions, and ImageKit media pipeline.</p>
-                        </div>
-                        <div class="work-card-actions">
-                            <a href="https://mythinkmate.vercel.app/" target="_blank" rel="noopener noreferrer" class="mono-label work-live-link" onclick="event.stopPropagation()">Live ↗</a>
-                            <a href="https://github.com/Shivamku19/Thinkmate" target="_blank" rel="noopener noreferrer" class="mono-label work-repo-link" onclick="event.stopPropagation()">GitHub ↗</a>
-                            <span class="circle-arrow" aria-hidden="true">↗</span>
-                        </div>
-                    </div>
-                </article>
-            </div>
-
-            <!-- More Ways I Build -->
-            <div class="more-work">
-                <div class="more-work-head">
-                    <span class="mono-label">MORE WAYS I BUILD</span>
-                </div>
-                <div class="work-index-row" data-open-case="tip2trip" tabindex="0" role="button">
-                    <span class="mono-label">05 / INTERNSHIP ENGINEERING</span>
-                    <span class="row-title">TIP2TRIP LLP — Travel Booking Platform</span>
-                    <span class="circle-arrow small" aria-hidden="true">↗</span>
-                </div>
-                <details class="stack-details">
-                    <summary class="mono-label">Inside the engineering stack <span aria-hidden="true">+</span></summary>
-                    <div class="stack-details-body">
-                        <p>Production stack used across featured projects and internship work: <strong>Next.js 16</strong>, <strong>React.js</strong>, <strong>Node.js</strong>, <strong>Express.js</strong>, <strong>Prisma ORM</strong>, <strong>PostgreSQL / Neon</strong>, <strong>MongoDB</strong>, <strong>Redis</strong>, <strong>WebRTC / Vonage</strong>, <strong>Inngest</strong>, <strong>Arcjet</strong>, <strong>Stripe</strong>, <strong>Google Gemini API</strong>, <strong>Groq LLM</strong>, <strong>OpenCV</strong>, <strong>MediaPipe</strong>, <strong>Docker</strong>, and <strong>AWS (EC2, S3)</strong>.</p>
-                    </div>
-                </details>
-            </div>
-        </section>
-
-        <!-- 5. CHAPTER INDEX STRIP -->
-        <nav class="chapter-strip" aria-label="Chapter shortcuts">
-            <a href="#work">All work <span>↗</span></a>
-            <a href="#journey">Education &amp; experience <span>↗</span></a>
-            <a href="#credentials">Certificates &amp; badges <span>↗</span></a>
-            <a href="#impact">Recognition &amp; stats <span>↗</span></a>
-        </nav>
-
-        <!-- 6. EXPERTISE / HOW I WORK (Synced Accordion) -->
-        <section id="expertise" class="editorial-section expertise-section">
-            <div class="section-topline">
-                <span class="mono-label">03 / HOW I THINK &amp; WORK</span>
-                <span class="mono-label">DEPTH MEETS PERSPECTIVE</span>
-            </div>
-
-            <div class="expertise-grid">
-                <div class="expertise-left">
-                    <h2 class="display-h2">
-                        How I work.
-                        <em class="display-italic">From idea to impact.</em>
-                    </h2>
-                    <span class="mono-label active-discipline" id="active-discipline">FULL-STACK ENGINEERING</span>
-                    <ol class="process-steps" id="process-steps">
-                        <li>
-                            <span class="step-num">01</span>
-                            <div>
-                                <strong>Understand the system</strong>
-                                <p>Map user roles, data models, failure modes, and security boundaries before writing code.</p>
-                            </div>
-                        </li>
-                        <li>
-                            <span class="step-num">02</span>
-                            <div>
-                                <strong>Architect for reliability</strong>
-                                <p>Design atomic database transactions, clean API contracts, and responsive component trees.</p>
-                            </div>
-                        </li>
-                        <li>
-                            <span class="step-num">03</span>
-                            <div>
-                                <strong>Ship &amp; optimize</strong>
-                                <p>Measure Core Web Vitals, automate background workflows, and tighten edge protection.</p>
-                            </div>
-                        </li>
-                    </ol>
-                </div>
-
-                <div class="expertise-accordion" id="expertise-accordion">
-                    <article class="accordion-item active" data-discipline="fullstack">
-                        <button type="button" class="accordion-trigger" aria-expanded="true">
-                            <div>
-                                <span class="mono-label">01 / FULL-STACK ENGINEERING</span>
-                                <h3>Build with structure and speed.</h3>
-                            </div>
-                            <span class="acc-symbol" aria-hidden="true">−</span>
-                        </button>
-                        <div class="accordion-panel">
-                            <p>Designing scalable web platforms with crisp interfaces, role-based access control, optimized ORM queries, and automated payment webhooks.</p>
-                            <div class="skill-bar-list">
-                                <span>Next.js 16 &amp; React</span>
-                                <span>Node.js &amp; Express</span>
-                                <span>TypeScript &amp; JavaScript</span>
-                                <span>Prisma ORM &amp; PostgreSQL</span>
-                                <span>Stripe Webhooks &amp; JWT</span>
-                                <span>Tailwind CSS &amp; Docker</span>
-                            </div>
-                        </div>
-                    </article>
-
-                    <article class="accordion-item" data-discipline="ai">
-                        <button type="button" class="accordion-trigger" aria-expanded="false">
-                            <div>
-                                <span class="mono-label">02 / AI &amp; REAL-TIME SYSTEMS</span>
-                                <h3>Make intelligence feel effortless.</h3>
-                            </div>
-                            <span class="acc-symbol" aria-hidden="true">+</span>
-                        </button>
-                        <div class="accordion-panel">
-                            <p>Embedding LLMs, computer vision pipelines, and low-latency WebRTC video streaming directly into reliable product workflows.</p>
-                            <div class="skill-bar-list">
-                                <span>Google Gemini API</span>
-                                <span>Groq LLM (LLaMA 3.3 70B)</span>
-                                <span>OpenAI API &amp; gTTS</span>
-                                <span>OpenCV &amp; MediaPipe</span>
-                                <span>WebRTC &amp; Vonage SDK</span>
-                                <span>Inngest Cron &amp; Arcjet</span>
-                            </div>
-                        </div>
-                    </article>
-
-                    <article class="accordion-item" data-discipline="dsa">
-                        <button type="button" class="accordion-trigger" aria-expanded="false">
-                            <div>
-                                <span class="mono-label">03 / ALGORITHMS &amp; CS CORE</span>
-                                <h3>Think clearly under constraints.</h3>
-                            </div>
-                            <span class="acc-symbol" aria-hidden="true">+</span>
-                        </button>
-                        <div class="accordion-panel">
-                            <p>Strong algorithmic foundation built through 1000+ DSA problems, competitive contests, and core computer science systems coursework.</p>
-                            <div class="skill-bar-list">
-                                <span>C++ &amp; Python</span>
-                                <span>Graphs, DP &amp; Trees</span>
-                                <span>System Design &amp; Microservices</span>
-                                <span>DBMS, OS &amp; Networks</span>
-                                <span>Redis &amp; MongoDB</span>
-                                <span>AWS (EC2, S3)</span>
-                            </div>
-                        </div>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <!-- 7. IMPACT STAGE -->
-        <section id="impact" class="impact-stage">
-            <div class="impact-rings" aria-hidden="true"></div>
-            <div class="editorial-section impact-inner">
-                <div class="section-topline">
-                    <span class="mono-label">04 / PEOPLE. PRODUCTS. POSSIBILITY.</span>
-                    <span class="mono-label">THE NUMBERS BEHIND THE CRAFT</span>
-                </div>
-
-                <h2 class="display-h2">
-                    Reach is a number.
-                    <em class="display-italic">Consistency is personal.</em>
-                </h2>
-
-                <div class="impact-numbers">
-                    <a href="https://codolio.com/profile/Botuser" target="_blank" rel="noopener noreferrer" class="impact-mega impact-stat-link">
-                        <span class="mega-num">1000<em class="accent-mark">+</em></span>
-                        <span class="mono-label">DSA PROBLEMS SOLVED · CODOLIO PROFILE ↗</span>
-                    </a>
-                    <div class="impact-side-nums">
-                        <a href="https://leetcode.com/u/BOTUSER01/" target="_blank" rel="noopener noreferrer" class="impact-stat-link">
-                            <span class="side-num">1751</span>
-                            <span class="mono-label">LEETCODE MAX RATING · 400+ SOLVED ↗</span>
-                        </a>
-                        <a href="https://www.codechef.com/users/bottuser" target="_blank" rel="noopener noreferrer" class="impact-stat-link">
-                            <span class="side-num">1596</span>
-                            <span class="mono-label">CODECHEF MAX · TOP 20% GLOBALLY ↗</span>
-                        </a>
-                        <a href="https://www.codechef.com/users/bottuser" target="_blank" rel="noopener noreferrer" class="impact-stat-link">
-                            <span class="side-num">#1336</span>
-                            <span class="mono-label">CODECHEF STARTERS 146 · OF 20,000+ ↗</span>
-                        </a>
-                    </div>
-                </div>
-
-                <div class="impact-story">
-                    <div class="impact-story-head">
-                        <span class="mono-label">RECOGNITION &amp; INDUSTRY STORY</span>
-                        <h3 class="display-h3">From classroom theory. <em class="display-italic">To real production systems.</em></h3>
-                    </div>
-                    <div class="milestone-strip">
-                        <div class="milestone-card">
-                            <span class="square-marker mono-label">MAY–JUL 2025</span>
-                            <h4>TIP2TRIP LLP Internship</h4>
-                            <p>Shipped role-specific dashboards (Travelers, Agents, Admin), optimized 10+ REST API endpoints with Prisma ORM, and automated Stripe booking webhooks.</p>
-                        </div>
-                        <div class="milestone-card">
-                            <span class="square-marker mono-label">SEP 2025</span>
-                            <h4>Smart India Hackathon (SIH)</h4>
-                            <p>Shortlisted among <strong>60+ teams</strong> with a blockchain-backed Tourist Safety System built for verifiable identity and rapid response.</p>
-                        </div>
-                        <div class="milestone-card">
-                            <span class="square-marker mono-label">JAN 2026</span>
-                            <h4>Hactopia Hackathon Finalist</h4>
-                            <p>Finished <strong>Top 5 Finalist</strong> among <strong>60+ participating teams</strong>, delivering a full-stack working prototype under tight hackathon deadlines.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- 8. CREDENTIALS & CERTIFICATES (Filterable 3-col Showcase) -->
-        <section id="credentials" class="editorial-section credentials-section">
-            <div class="section-topline">
-                <span class="mono-label">05 / VERIFIED CREDENTIALS</span>
-                <span class="mono-label">PROOF OF PRACTICE. PROOF OF DEPTH.</span>
-            </div>
-
-            <div class="cred-head-row">
-                <h2 class="display-h2">
-                    Always learning.
-                    <em class="display-italic">Verified along the way.</em>
-                </h2>
-                <p class="body-copy cred-intro">
-                    Role certifications, skill assessments, graph theory mentorship, and daily coding streaks across LeetCode, HackerRank, AlgoUniversity, KnowledgeGate, Physics Wallah, CodeChef, and Unstop.
-                </p>
-            </div>
-
-            <div class="cred-filter-bar">
-                <div class="filter-pills" role="tablist" aria-label="Filter credentials">
-                    <button type="button" class="filter-pill active" data-cred-filter="all" role="tab" aria-selected="true">All</button>
-                    <button type="button" class="filter-pill" data-cred-filter="development" role="tab" aria-selected="false">Development &amp; Role</button>
-                    <button type="button" class="filter-pill" data-cred-filter="dsa" role="tab" aria-selected="false">DSA &amp; CP</button>
-                    <button type="button" class="filter-pill" data-cred-filter="badge" role="tab" aria-selected="false">Badges &amp; Contests</button>
-                </div>
-                <span class="mono-label" id="cred-counter" aria-live="polite">09 VERIFIED ITEMS</span>
-            </div>
-
-            <div class="cred-grid" id="cred-grid">
-                <!-- 1. AlgoUniversity -->
-                <article class="cred-card" data-cred-category="dsa">
-                    <div class="cred-thumb cred-thumb-img" data-lightbox-src="assets/certificates/algo-certificate.png" data-lightbox-title="Graph Theory Programming Camp — AlgoUniversity" role="button" tabindex="0">
-                        <img src="assets/certificates/algo-certificate.png" alt="AlgoUniversity Graph Theory Programming Camp" loading="lazy">
-                        <span class="cred-chip">AlgoUniversity</span>
-                        <span class="cred-open-dot" aria-hidden="true">↗</span>
-                    </div>
-                    <span class="mono-label cred-kicker">ALGOUNIVERSITY / MAR 2026</span>
-                    <h3>Graph Theory Programming Camp</h3>
-                    <p>Completed advanced graph camp conquering 17 advanced problems under Codeforces Master Manas Kumar Verma.</p>
-                    <div class="cred-links">
-                        <button type="button" class="underline-link mono-link" data-lightbox-src="assets/certificates/algo-certificate.png" data-lightbox-title="Graph Theory Programming Camp — AlgoUniversity">Preview ↗</button>
-                        <a href="assets/certificates/algo-certificate.png" download class="underline-link mono-link subtle-link">Download</a>
-                    </div>
-                </article>
-
-                <!-- 2. LeetCode 100 Days -->
-                <article class="cred-card" data-cred-category="badge dsa">
-                    <div class="cred-thumb cred-thumb-img cred-thumb-contain" data-lightbox-src="assets/certificates/leetcode-100-days.png" data-lightbox-title="LeetCode 100 Days Badge 2026" role="button" tabindex="0">
-                        <img src="assets/certificates/leetcode-100-days.png" alt="LeetCode 100 Days Badge 2026" loading="lazy">
-                        <span class="cred-chip">LeetCode</span>
-                        <span class="cred-open-dot" aria-hidden="true">↗</span>
-                    </div>
-                    <span class="mono-label cred-kicker">LEETCODE / MAY 2026</span>
-                    <h3>100 Days Badge 2026</h3>
-                    <p>Awarded for solving Data Structures &amp; Algorithms problems for 100+ days in 2026.</p>
-                    <div class="cred-links">
-                        <button type="button" class="underline-link mono-link" data-lightbox-src="assets/certificates/leetcode-100-days.png" data-lightbox-title="LeetCode 100 Days Badge 2026">Preview ↗</button>
-                        <a href="assets/certificates/leetcode-100-days.png" download class="underline-link mono-link subtle-link">Download</a>
-                    </div>
-                </article>
-
-                <!-- 3. LeetCode 50 Days -->
-                <article class="cred-card" data-cred-category="badge dsa">
-                    <div class="cred-thumb cred-thumb-img cred-thumb-contain" data-lightbox-src="assets/certificates/leetcode-badge.png" data-lightbox-title="LeetCode 50 Days Badge 2026" role="button" tabindex="0">
-                        <img src="assets/certificates/leetcode-badge.png" alt="LeetCode 50 Days Badge 2026" loading="lazy">
-                        <span class="cred-chip">LeetCode</span>
-                        <span class="cred-open-dot" aria-hidden="true">↗</span>
-                    </div>
-                    <span class="mono-label cred-kicker">LEETCODE / MAR 2026</span>
-                    <h3>50 Days Badge 2026</h3>
-                    <p>Earned for sustaining a 50+ day algorithmic problem-solving streak in 2026.</p>
-                    <div class="cred-links">
-                        <button type="button" class="underline-link mono-link" data-lightbox-src="assets/certificates/leetcode-badge.png" data-lightbox-title="LeetCode 50 Days Badge 2026">Preview ↗</button>
-                        <a href="assets/certificates/leetcode-badge.png" download class="underline-link mono-link subtle-link">Download</a>
-                    </div>
-                </article>
-
-                <!-- 4. HackerRank SWE Intern -->
-                <article class="cred-card" data-cred-category="development">
-                    <a href="assets/certificates/swe-certificate.pdf" target="_blank" rel="noopener noreferrer" class="cred-thumb cred-thumb-pdf">
-                        <span class="pdf-monogram">HR</span>
-                        <span class="pdf-title">Software Engineer Intern</span>
-                        <span class="mono-label">ID: 2CEAEFE332EE</span>
-                        <span class="cred-chip">HackerRank PDF</span>
-                    </a>
-                    <span class="mono-label cred-kicker">HACKERRANK / FEB 2026</span>
-                    <h3>Software Engineer Intern</h3>
-                    <p>Role certification validating problem-solving, SQL, and software engineering fundamentals.</p>
-                    <div class="cred-links">
-                        <a href="assets/certificates/swe-certificate.pdf" target="_blank" rel="noopener noreferrer" class="underline-link mono-link">Open PDF ↗</a>
-                        <a href="assets/certificates/swe-certificate.pdf" download class="underline-link mono-link subtle-link">Download</a>
-                    </div>
-                </article>
-
-                <!-- 5. HackerRank SQL Basic -->
-                <article class="cred-card" data-cred-category="development">
-                    <a href="assets/certificates/sql-basic-certificate.pdf" target="_blank" rel="noopener noreferrer" class="cred-thumb cred-thumb-pdf">
-                        <span class="pdf-monogram">SQL</span>
-                        <span class="pdf-title">SQL (Basic)</span>
-                        <span class="mono-label">ID: 0644AE21A126</span>
-                        <span class="cred-chip">HackerRank PDF</span>
-                    </a>
-                    <span class="mono-label cred-kicker">HACKERRANK / JAN 2026</span>
-                    <h3>SQL (Basic) Certification</h3>
-                    <p>Verified proficiency in relational queries, joins, aggregations, and filtering.</p>
-                    <div class="cred-links">
-                        <a href="assets/certificates/sql-basic-certificate.pdf" target="_blank" rel="noopener noreferrer" class="underline-link mono-link">Open PDF ↗</a>
-                        <a href="assets/certificates/sql-basic-certificate.pdf" download class="underline-link mono-link subtle-link">Download</a>
-                    </div>
-                </article>
-
-                <!-- 6. KnowledgeGate React & Redux -->
-                <article class="cred-card" data-cred-category="development">
-                    <a href="assets/certificates/react-redux-certificate.pdf" target="_blank" rel="noopener noreferrer" class="cred-thumb cred-thumb-pdf">
-                        <span class="pdf-monogram">KG</span>
-                        <span class="pdf-title">React &amp; Redux · 86%</span>
-                        <span class="mono-label">CERT-1760473398844</span>
-                        <span class="cred-chip">KnowledgeGate PDF</span>
-                    </a>
-                    <span class="mono-label cred-kicker">KNOWLEDGEGATE / OCT 2025</span>
-                    <h3>React and Redux</h3>
-                    <p>Comprehensive frontend state management certification completed with an 86% score.</p>
-                    <div class="cred-links">
-                        <a href="assets/certificates/react-redux-certificate.pdf" target="_blank" rel="noopener noreferrer" class="underline-link mono-link">Open PDF ↗</a>
-                        <a href="https://www.knowledgegate.ai/certificate/08513CF1" target="_blank" rel="noopener noreferrer" class="underline-link mono-link subtle-link">Verify ↗</a>
-                    </div>
-                </article>
-
-                <!-- 7. Physics Wallah C++ with DSA -->
-                <article class="cred-card" data-cred-category="dsa">
-                    <a href="assets/certificates/dsa-pw-certificate.pdf" target="_blank" rel="noopener noreferrer" class="cred-thumb cred-thumb-pdf">
-                        <span class="pdf-monogram">PW</span>
-                        <span class="pdf-title">C++ with DSA</span>
-                        <span class="mono-label">FEB'24 PROGRAM</span>
-                        <span class="cred-chip">PW PDF</span>
-                    </a>
-                    <span class="mono-label cred-kicker">PHYSICS WALLAH / AUG 2026</span>
-                    <h3>C++ with DSA Program</h3>
-                    <p>Completed structured Data Structures and Algorithms program in C++.</p>
-                    <div class="cred-links">
-                        <a href="assets/certificates/dsa-pw-certificate.pdf" target="_blank" rel="noopener noreferrer" class="underline-link mono-link">Open PDF ↗</a>
-                        <a href="assets/certificates/dsa-pw-certificate.pdf" download class="underline-link mono-link subtle-link">Download</a>
-                    </div>
-                </article>
-
-                <!-- 8. CodeChef 500 -->
-                <article class="cred-card" data-cred-category="dsa badge">
-                    <a href="assets/certificates/codechef-500.pdf" target="_blank" rel="noopener noreferrer" class="cred-thumb cred-thumb-pdf">
-                        <span class="pdf-monogram">CC</span>
-                        <span class="pdf-title">500 Difficulty Track</span>
-                        <span class="mono-label">ID: 2013e61</span>
-                        <span class="cred-chip">CodeChef PDF</span>
-                    </a>
-                    <span class="mono-label cred-kicker">CODECHEF / JUL 2026</span>
-                    <h3>500 Difficulty Rating Practice</h3>
-                    <p>Completed all CodeChef practice problems in the 500 difficulty rating track.</p>
-                    <div class="cred-links">
-                        <a href="assets/certificates/codechef-500.pdf" target="_blank" rel="noopener noreferrer" class="underline-link mono-link">Open PDF ↗</a>
-                        <a href="https://www.codechef.com/certificates/verify" target="_blank" rel="noopener noreferrer" class="underline-link mono-link subtle-link">Verify ↗</a>
-                    </div>
-                </article>
-
-                <!-- 9. Unstop CodeStorm -->
-                <article class="cred-card" data-cred-category="badge">
-                    <a href="assets/certificates/unstop-certificate.pdf" target="_blank" rel="noopener noreferrer" class="cred-thumb cred-thumb-pdf">
-                        <span class="pdf-monogram">US</span>
-                        <span class="pdf-title">CodeStorm | Enyugma'26</span>
-                        <span class="mono-label">IIIT BHAGALPUR</span>
-                        <span class="cred-chip">Unstop PDF</span>
-                    </a>
-                    <span class="mono-label cred-kicker">UNSTOP / MAR 2026</span>
-                    <h3>CodeStorm | Enyugma'26</h3>
-                    <p>Round 1 Online Code Contest at Enyugma'26 organized by IIIT Bhagalpur.</p>
-                    <div class="cred-links">
-                        <a href="assets/certificates/unstop-certificate.pdf" target="_blank" rel="noopener noreferrer" class="underline-link mono-link">Open PDF ↗</a>
-                        <a href="assets/certificates/unstop-certificate.pdf" download class="underline-link mono-link subtle-link">Download</a>
-                    </div>
-                </article>
-            </div>
-        </section>
-
-        <!-- 9. JOURNEY & EDUCATION TIMELINE -->
-        <section id="journey" class="editorial-section journey-section">
-            <div class="section-topline">
-                <span class="mono-label">INTERLUDE / STILL BECOMING</span>
-                <span class="mono-label">A JOURNEY IN MOTION</span>
-            </div>
-
-            <div class="journey-grid">
-                <div class="journey-left">
-                    <h2 class="display-h2">
-                        Started with code.
-                        <em class="display-italic">Kept building systems.</em>
-                    </h2>
-                    <p class="body-copy">
-                        Every chapter added a layer — from CS fundamentals at IIIT Bhagalpur and algorithmic contests to real-world internships, hackathons, and AI-powered products.
-                    </p>
-                    <div class="coursework-block">
-                        <span class="mono-label coursework-title">CORE COURSEWORK · IIIT BHAGALPUR</span>
-                        <div class="coursework-list">
-                            <span>Data Structures &amp; Algorithms</span>
+                        <h3>IIIT Bhagalpur</h3>
+                        <p class="entry-sub">B.Tech in Computer Science and Engineering</p>
+                        <p class="entry-coursework-label">Relevant Coursework</p>
+                        <div class="chips">
+                            <span>DSA</span>
                             <span>OOP</span>
                             <span>DBMS</span>
                             <span>Operating Systems</span>
@@ -820,148 +290,175 @@
                         </div>
                     </div>
                 </div>
-
-                <ol class="journey-timeline">
-                    <li>
-                        <span class="mono-label timeline-year">2023</span>
-                        <h3>Indian Institute of Information Technology, Bhagalpur</h3>
-                        <p>Started B.Tech in Computer Science and Engineering (CGPA: 7.73 / 10). Built foundations in C, C++, Python, and core systems.</p>
-                    </li>
-                    <li>
-                        <span class="mono-label timeline-year">2024</span>
-                        <h3>Algorithms &amp; Competitive Programming</h3>
-                        <p>Scaled problem solving past hundreds of DSA problems, reaching CodeChef Starters 146 Global Rank 1336 / 20,000+.</p>
-                    </li>
-                    <li>
-                        <span class="mono-label timeline-year">2025</span>
-                        <h3>TIP2TRIP LLP Internship &amp; SIH Shortlist</h3>
-                        <p>Full Stack Developer Intern shipping role-specific dashboards, 10+ REST endpoints, and Stripe webhooks. Shortlisted in Smart India Hackathon (blockchain Tourist Safety System).</p>
-                    </li>
-                    <li>
-                        <span class="mono-label timeline-year">TODAY</span>
-                        <h3>Hactopia Top 5, Flagship AI Projects &amp; 1000+ DSA</h3>
-                        <p>Shipping Welth, CareConnect, Realtime-AI-GYM Trainer, and Thinkmate. Max ratings: LeetCode 1751 &amp; CodeChef 1596 (Top 20%).</p>
-                    </li>
-                    <li>
-                        <span class="mono-label timeline-year">NEXT</span>
-                        <h3>2027 Graduation &amp; Software Engineering Roles</h3>
-                        <p>Open to Full-Stack and Software Engineering internships, graduate roles, and ambitious collaborative builds.</p>
-                    </li>
-                </ol>
             </div>
         </section>
 
-        <!-- 10. CONTACT -->
-        <section id="contact" class="editorial-section contact-section">
-            <div class="section-topline">
-                <span class="mono-label">06 / THE NEXT CHAPTER</span>
-                <span class="mono-label">LET'S MAKE IT MATTER</span>
-            </div>
-
-            <div class="contact-inner">
-                <div class="contact-status">
-                    <span class="live-dot" aria-hidden="true"></span>
-                    <span class="mono-label">OPEN TO MEANINGFUL CONVERSATIONS</span>
-                </div>
-                <h2 class="contact-headline">
-                    Something great starts with
-                    <em class="display-italic">a hello.</em>
-                </h2>
-                <a href="mailto:shivamgzp612005@gmail.com" class="contact-big-link">
-                    <span>Let's connect</span>
-                    <span aria-hidden="true">↗</span>
-                </a>
-                <p class="body-copy contact-note">
-                    Always glad to talk about full-stack engineering roles, collaborative AI projects, or challenging problems worth solving.
-                </p>
-
-                <div class="contact-utils">
-                    <button type="button" class="copy-pill mono-label" data-copy="shivamgzp612005@gmail.com">shivamgzp612005@gmail.com · Copy</button>
-                    <button type="button" class="copy-pill mono-label" data-copy="+91-8081729681">+91-8081729681 · Copy</button>
-                </div>
-
-                <form class="editorial-form" id="contact-form" novalidate>
-                    <div class="form-row">
-                        <input type="text" id="contact-name" name="name" placeholder="Your name" aria-label="Your name" required>
-                        <input type="email" id="contact-email" name="email" placeholder="Your email" aria-label="Your email" required>
+        <!-- 6. CERTIFICATES (Compact 3-Col Grid) -->
+        <section id="certificates" class="section section-alt">
+            <div class="container">
+                <div class="section-head">
+                    <div>
+                        <span class="eyebrow">04 / Credentials</span>
+                        <h2 class="section-title">Certificates &amp; <em>Badges</em></h2>
                     </div>
-                    <textarea id="contact-message" name="message" rows="3" placeholder="Tell me about the role, project, or idea..." aria-label="Message" required></textarea>
-                    <div class="form-submit-row">
-                        <button type="submit" class="pill-cta submit-btn">Send message ↗</button>
-                        <p class="form-status mono-label" id="form-status" role="status" aria-live="polite"></p>
+                    <div class="filter-pills" role="tablist" aria-label="Filter certificates">
+                        <button type="button" class="filter-pill active" data-cred-filter="all" role="tab" aria-selected="true">All (9)</button>
+                        <button type="button" class="filter-pill" data-cred-filter="development" role="tab" aria-selected="false">Dev</button>
+                        <button type="button" class="filter-pill" data-cred-filter="dsa" role="tab" aria-selected="false">DSA</button>
+                        <button type="button" class="filter-pill" data-cred-filter="badge" role="tab" aria-selected="false">Badges</button>
+                    </div>
+                </div>
+
+                <div class="cert-grid">
+                    <article class="cert-card" data-cred-category="dsa">
+                        <button type="button" class="cert-thumb" data-lightbox-src="assets/certificates/algo-certificate.png" data-lightbox-title="AlgoUniversity — Graph Theory Programming Camp">
+                            <img src="assets/certificates/algo-certificate.png" alt="AlgoUniversity Graph Theory" loading="lazy">
+                        </button>
+                        <span class="cert-issuer">AlgoUniversity · Mar 2026</span>
+                        <h3>Graph Theory Programming Camp</h3>
+                    </article>
+
+                    <article class="cert-card" data-cred-category="badge dsa">
+                        <button type="button" class="cert-thumb cert-thumb-contain" data-lightbox-src="assets/certificates/leetcode-100-days.png" data-lightbox-title="LeetCode 100 Days Badge 2026">
+                            <img src="assets/certificates/leetcode-100-days.png" alt="LeetCode 100 Days Badge" loading="lazy">
+                        </button>
+                        <span class="cert-issuer">LeetCode · May 2026</span>
+                        <h3>100 Days Badge 2026</h3>
+                    </article>
+
+                    <article class="cert-card" data-cred-category="badge dsa">
+                        <button type="button" class="cert-thumb cert-thumb-contain" data-lightbox-src="assets/certificates/leetcode-badge.png" data-lightbox-title="LeetCode 50 Days Badge 2026">
+                            <img src="assets/certificates/leetcode-badge.png" alt="LeetCode 50 Days Badge" loading="lazy">
+                        </button>
+                        <span class="cert-issuer">LeetCode · Mar 2026</span>
+                        <h3>50 Days Badge 2026</h3>
+                    </article>
+
+                    <article class="cert-card" data-cred-category="development">
+                        <a href="assets/certificates/swe-certificate.pdf" target="_blank" rel="noopener noreferrer" class="cert-thumb cert-pdf">
+                            <strong>HackerRank</strong>
+                            <span>Software Engineer Intern · PDF ↗</span>
+                        </a>
+                        <span class="cert-issuer">HackerRank · Feb 2026</span>
+                        <h3>Software Engineer Intern</h3>
+                    </article>
+
+                    <article class="cert-card" data-cred-category="development">
+                        <a href="assets/certificates/sql-basic-certificate.pdf" target="_blank" rel="noopener noreferrer" class="cert-thumb cert-pdf">
+                            <strong>HackerRank</strong>
+                            <span>SQL (Basic) · PDF ↗</span>
+                        </a>
+                        <span class="cert-issuer">HackerRank · Jan 2026</span>
+                        <h3>SQL (Basic) Certification</h3>
+                    </article>
+
+                    <article class="cert-card" data-cred-category="development">
+                        <a href="assets/certificates/react-redux-certificate.pdf" target="_blank" rel="noopener noreferrer" class="cert-thumb cert-pdf">
+                            <strong>KnowledgeGate</strong>
+                            <span>React &amp; Redux (86%) · PDF ↗</span>
+                        </a>
+                        <span class="cert-issuer">KnowledgeGate · Oct 2025</span>
+                        <h3>React and Redux</h3>
+                    </article>
+
+                    <article class="cert-card" data-cred-category="dsa">
+                        <a href="assets/certificates/dsa-pw-certificate.pdf" target="_blank" rel="noopener noreferrer" class="cert-thumb cert-pdf">
+                            <strong>Physics Wallah</strong>
+                            <span>C++ with DSA · PDF ↗</span>
+                        </a>
+                        <span class="cert-issuer">Physics Wallah · Aug 2026</span>
+                        <h3>C++ with DSA Program</h3>
+                    </article>
+
+                    <article class="cert-card" data-cred-category="dsa badge">
+                        <a href="assets/certificates/codechef-500.pdf" target="_blank" rel="noopener noreferrer" class="cert-thumb cert-pdf">
+                            <strong>CodeChef</strong>
+                            <span>500 Difficulty Track · PDF ↗</span>
+                        </a>
+                        <span class="cert-issuer">CodeChef · Jul 2026</span>
+                        <h3>500 Difficulty Practice</h3>
+                    </article>
+
+                    <article class="cert-card" data-cred-category="badge">
+                        <a href="assets/certificates/unstop-certificate.pdf" target="_blank" rel="noopener noreferrer" class="cert-thumb cert-pdf">
+                            <strong>Unstop</strong>
+                            <span>CodeStorm Enyugma'26 · PDF ↗</span>
+                        </a>
+                        <span class="cert-issuer">Unstop · Mar 2026</span>
+                        <h3>CodeStorm | Enyugma'26</h3>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. COMPACT CONTACT -->
+        <section id="contact" class="section">
+            <div class="container contact-box">
+                <div>
+                    <span class="eyebrow">05 / Contact</span>
+                    <h2 class="section-title">Let's build something <em>great.</em></h2>
+                    <p class="body-text">Open to full-stack internships, software engineering roles, and collaborative projects.</p>
+                    <div class="copy-row">
+                        <button type="button" class="copy-pill" data-copy="shivamgzp612005@gmail.com">shivamgzp612005@gmail.com · Copy</button>
+                        <button type="button" class="copy-pill" data-copy="+91-8081729681">+91-8081729681 · Copy</button>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contact-form" novalidate>
+                    <div class="form-row">
+                        <input type="text" id="contact-name" placeholder="Your name" aria-label="Your name" required>
+                        <input type="email" id="contact-email" placeholder="Your email" aria-label="Your email" required>
+                    </div>
+                    <textarea id="contact-message" rows="3" placeholder="Write a short message..." aria-label="Message" required></textarea>
+                    <div class="form-bottom">
+                        <button type="submit" class="btn-primary">Send Message ↗</button>
+                        <span class="form-status" id="form-status" role="status" aria-live="polite"></span>
                     </div>
                 </form>
             </div>
         </section>
     </main>
 
-    <!-- 11. FOOTER -->
-    <footer class="editorial-footer">
-        <div class="footer-top">
-            <a href="#top" class="footer-brand">Shivam Kumar<span class="accent-mark">.</span></a>
-            <div class="footer-right">
-                <a href="https://linkedin.com/in/shivamku19" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+    <!-- Minimal Footer -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <span class="footer-copy">© 2026 Shivam Kumar</span>
+            <div class="footer-links">
                 <a href="https://github.com/Shivamku19" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                <a href="https://linkedin.com/in/shivamku19" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
                 <a href="https://leetcode.com/u/BOTUSER01/" target="_blank" rel="noopener noreferrer">LeetCode ↗</a>
                 <a href="https://www.codechef.com/users/bottuser" target="_blank" rel="noopener noreferrer">CodeChef ↗</a>
                 <a href="https://codolio.com/profile/Botuser" target="_blank" rel="noopener noreferrer">Codolio ↗</a>
-                <a href="mailto:shivamgzp612005@gmail.com">Email ↗</a>
-                <button type="button" class="footer-top-btn" id="back-to-top" aria-label="Back to top">↑</button>
             </div>
-        </div>
-        <div class="footer-bottom mono-label">
-            <span>© 2026 SHIVAM KUMAR</span>
-            <span>BUILT WITH INTENT. ALWAYS EVOLVING.</span>
-            <span>INDIA ↗ THE WORLD</span>
         </div>
     </footer>
 
-    <!-- Fixed Bottom-Right Motion Toggle -->
-    <button type="button" class="motion-toggle mono-label" id="motion-toggle" aria-pressed="true" aria-label="Toggle motion animations">
-        <span class="motion-dot" aria-hidden="true"></span>
-        <span id="motion-label">MOTION ON</span>
-    </button>
-
-    <!-- Case Study Modal -->
+    <!-- Project Details Modal -->
     <div class="modal-overlay" id="case-modal" role="dialog" aria-modal="true" aria-labelledby="case-title" hidden>
-        <div class="case-dialog">
-            <button type="button" class="modal-close" id="case-close" aria-label="Close case study">×</button>
-            <span class="mono-label case-kicker" id="case-kicker">SELECTED WORK</span>
-            <h3 class="case-title" id="case-title"></h3>
-            <p class="lead-copy" id="case-subtitle"></p>
-
-            <div class="case-section">
-                <span class="mono-label case-label">01 / CONTEXT</span>
-                <p id="case-context"></p>
-            </div>
-            <div class="case-section">
-                <span class="mono-label case-label">02 / MY CONTRIBUTION</span>
-                <ul class="case-list" id="case-highlights"></ul>
-            </div>
-            <div class="case-section">
-                <span class="mono-label case-label">03 / TECHNOLOGY STACK</span>
-                <div class="case-tags" id="case-tech"></div>
-            </div>
-            <div class="case-actions">
-                <div class="case-action-group">
-                    <a href="#" target="_blank" rel="noopener noreferrer" class="pill-cta" id="case-live">Visit Live ↗</a>
-                    <a href="#" target="_blank" rel="noopener noreferrer" class="underline-link mono-link" id="case-github">Source Code ↗</a>
-                </div>
-                <button type="button" class="underline-link mono-link" id="case-next">Next story →</button>
+        <div class="modal-card">
+            <button type="button" class="modal-close" id="case-close" aria-label="Close">×</button>
+            <span class="eyebrow" id="case-kicker">Project</span>
+            <h3 class="modal-title" id="case-title"></h3>
+            <p class="body-text" id="case-subtitle"></p>
+            <ul class="modal-list" id="case-highlights"></ul>
+            <div class="chips" id="case-tech"></div>
+            <div class="modal-actions">
+                <a href="#" target="_blank" rel="noopener noreferrer" class="btn-primary" id="case-live">Visit Live ↗</a>
+                <a href="#" target="_blank" rel="noopener noreferrer" class="btn-secondary" id="case-github">GitHub ↗</a>
             </div>
         </div>
     </div>
 
-    <!-- Certificate Image Lightbox -->
+    <!-- Certificate Lightbox -->
     <div class="modal-overlay" id="lightbox-modal" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
-        <div class="lightbox-dialog">
+        <div class="modal-card modal-lightbox">
             <button type="button" class="modal-close" id="lightbox-close" aria-label="Close preview">×</button>
             <img src="" alt="" id="lightbox-img" class="lightbox-img">
-            <p class="mono-label lightbox-caption" id="lightbox-title"></p>
+            <p class="lightbox-caption" id="lightbox-title"></p>
         </div>
     </div>
 
-    <div class="toast mono-label" id="toast-banner" role="status" aria-live="polite"></div>
+    <div class="toast" id="toast-banner" role="status" aria-live="polite"></div>
 
     <script src="app.js"></script>
 </body>
