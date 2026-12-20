@@ -401,4 +401,49 @@ document.addEventListener('DOMContentLoaded', () => {
             contactForm.reset();
         });
     }
+
+    // Floating Back-to-Top button
+    const backToTopBtn = document.getElementById('back-to-top');
+    if (backToTopBtn) {
+        window.addEventListener('scroll', () => {
+            backToTopBtn.classList.toggle('visible', window.scrollY > 420);
+        }, { passive: true });
+        backToTopBtn.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    }
+
+    // Active Navigation Scroll Spy
+    const sections = document.querySelectorAll('main section[id]');
+    const navAnchors = document.querySelectorAll('.nav-links a[href^="#"]');
+    if (sections.length && navAnchors.length) {
+        const spyObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const id = entry.target.getAttribute('id');
+                    navAnchors.forEach(link => {
+                        link.classList.toggle('active', link.getAttribute('href') === `#${id}`);
+                    });
+                }
+            });
+        }, { rootMargin: '-35% 0px -55% 0px' });
+        sections.forEach(sec => spyObserver.observe(sec));
+    }
+
+    // Scroll Reveal Animations
+    const revealTargets = document.querySelectorAll(
+        '.section-header, .about-text, .pillar-card, .timeline-item, .skill-category, .project-card, .cert-card, .stat-card, .hackathon-card, .contact-info-card, .contact-form'
+    );
+    if ('IntersectionObserver' in window && revealTargets.length) {
+        revealTargets.forEach(el => el.classList.add('reveal'));
+        const revealObserver = new IntersectionObserver((entries, obs) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('in-view');
+                    obs.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.08 });
+        revealTargets.forEach(el => revealObserver.observe(el));
+    }
 });
