@@ -2242,6 +2242,17 @@ html[data-motion="off"] * {
     gap: 16px;
 }
 
+.case-action-group {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.case-action-group .pill-cta[hidden] {
+    display: none;
+}
+
 /* Toast */
 .toast {
     position: fixed;
