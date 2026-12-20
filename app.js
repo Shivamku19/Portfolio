@@ -278,6 +278,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 'Managed asynchronous workflows and scheduled cron jobs via Inngest, secured by Arcjet.'
             ],
             tech: ['Next.js 16', 'Tailwind CSS v4', 'Prisma ORM', 'PostgreSQL', 'Google Gemini API', 'Inngest', 'Arcjet', 'Recharts'],
+            live: 'https://mywelth.vercel.app/',
             github: 'https://github.com/Shivamku19/Welth'
         },
         careconnect: {
@@ -292,6 +293,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 'Secured all application routes at the edge via Next.js Middleware.'
             ],
             tech: ['Next.js 16', 'Clerk RBAC', 'Prisma ORM', 'Neon Postgres', 'Vonage Server SDK', 'WebRTC'],
+            live: 'https://mycareconnect.vercel.app/',
             github: 'https://github.com/Shivamku19/CareConnect'
         },
         aigym: {
@@ -320,6 +322,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 'Added ImageKit for fast, optimized media storage and delivery.'
             ],
             tech: ['MongoDB', 'Express.js', 'React.js', 'Node.js', 'OpenAI API', 'Stripe', 'JWT', 'ImageKit'],
+            live: 'https://mythinkmate.vercel.app/',
             github: 'https://github.com/Shivamku19/Thinkmate'
         },
         tip2trip: {
@@ -350,6 +353,15 @@ document.addEventListener('DOMContentLoaded', () => {
         document.getElementById('case-context').textContent = info.context;
         document.getElementById('case-highlights').innerHTML = info.highlights.map(h => `<li>${h}</li>`).join('');
         document.getElementById('case-tech').innerHTML = info.tech.map(t => `<span>${t}</span>`).join('');
+        const liveEl = document.getElementById('case-live');
+        if (liveEl) {
+            if (info.live) {
+                liveEl.href = info.live;
+                liveEl.hidden = false;
+            } else {
+                liveEl.hidden = true;
+            }
+        }
         document.getElementById('case-github').href = info.github;
         caseModal.hidden = false;
         document.body.style.overflow = 'hidden';
