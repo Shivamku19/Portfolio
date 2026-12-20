@@ -152,4 +152,24 @@ document.addEventListener('DOMContentLoaded', () => {
             });
         });
     });
+
+    // Project category filtering
+    const projectTabs = document.querySelectorAll('[data-project-filter]');
+    const projectCards = document.querySelectorAll('[data-project-category]');
+
+    projectTabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+            const filter = tab.dataset.projectFilter;
+            projectTabs.forEach(t => {
+                const active = t === tab;
+                t.classList.toggle('active', active);
+                t.setAttribute('aria-selected', String(active));
+            });
+            projectCards.forEach(card => {
+                const categories = (card.dataset.projectCategory || '').split(' ');
+                const show = filter === 'all' || categories.includes(filter);
+                card.classList.toggle('is-hidden', !show);
+            });
+        });
+    });
 });
