@@ -984,7 +984,7 @@ h1, h2, h3, h4 {
 .projects-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-    gap: 2rem;
+    gap: 1.75rem;
 }
 
 .project-card {
@@ -992,40 +992,115 @@ h1, h2, h3, h4 {
     flex-direction: column;
     justify-content: space-between;
     height: 100%;
+    padding: 1.85rem;
+}
+
+.project-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+    flex-wrap: wrap;
+}
+
+.project-badge {
+    font-size: 0.74rem;
+    font-weight: 600;
+    padding: 0.22rem 0.65rem;
+    border-radius: var(--radius-pill);
+    background: var(--primary-soft);
+    color: var(--primary);
+}
+
+.project-badge.badge-subtle {
+    background: var(--bg-elevated);
+    color: var(--text-secondary);
+    border: var(--glass-border);
+}
+
+.project-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
 }
 
 .project-content h3 {
-    font-size: 1.4rem;
-    margin-bottom: 0.25rem;
+    font-size: 1.28rem;
+    margin-bottom: 0.75rem;
     color: var(--text-main);
+    line-height: 1.3;
 }
 
 .project-date {
-    font-size: 0.85rem;
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
     color: var(--text-muted);
-    margin-bottom: 1.25rem;
+    margin-bottom: 0;
 }
 
 .project-desc {
     color: var(--text-muted);
-    font-size: 0.95rem;
-    margin-bottom: 1.5rem;
+    font-size: 0.94rem;
+    line-height: 1.65;
+    margin-bottom: 1.35rem;
 }
 
 .project-tech {
     display: flex;
     flex-wrap: wrap;
-    gap: 0.5rem;
+    gap: 0.45rem;
     margin-top: auto;
 }
 
 .project-tech span {
-    font-size: 0.8rem;
+    font-size: 0.78rem;
     color: var(--primary);
     font-weight: 500;
-    background: rgba(37, 99, 235, 0.1);
-    padding: 0.25rem 0.6rem;
-    border-radius: 4px;
+    background: var(--primary-soft);
+    padding: 0.24rem 0.6rem;
+    border-radius: var(--radius-sm);
+}
+
+.project-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 1.4rem;
+    padding-top: 1.1rem;
+    border-top: var(--glass-border);
+}
+
+.project-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    color: var(--text-main);
+    text-decoration: none;
+    font-size: 0.88rem;
+    font-weight: 600;
+    transition: var(--transition);
+}
+
+.project-link:hover {
+    color: var(--primary);
+}
+
+.project-details-btn {
+    background: transparent;
+    border: none;
+    color: var(--primary);
+    font-family: var(--font-sans);
+    font-size: 0.88rem;
+    font-weight: 600;
+    cursor: pointer;
+    padding: 0.25rem 0;
+    transition: var(--transition);
+}
+
+.project-details-btn:hover {
+    transform: translateX(3px);
 }
 
 /* Achievements Section */
