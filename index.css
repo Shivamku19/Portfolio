@@ -1418,33 +1418,77 @@ h1, h2, h3, h4 {
 }
 
 /* Achievements Section */
-.achievements-list ul {
-    list-style: none;
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 1.25rem;
+    margin-bottom: 1.75rem;
 }
 
-.achievements-list li {
-    padding: 1rem 0;
-    border-bottom: 1px solid var(--border-color);
-    color: var(--text-muted);
+.stat-card {
+    padding: 1.65rem 1.4rem;
+    text-align: center;
     display: flex;
-    align-items: flex-start;
+    flex-direction: column;
+    gap: 0.35rem;
 }
 
-.achievements-list li:last-child {
-    border-bottom: none;
-}
-
-.achievements-list li::before {
-    content: '•';
+.stat-label {
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
     color: var(--primary);
-    margin-right: 1rem;
-    font-size: 1.5rem;
-    line-height: 1;
 }
 
-.achievements-list strong {
+.stat-value {
+    font-family: var(--font-heading);
+    font-size: 2.25rem;
+    font-weight: 800;
     color: var(--text-main);
-    margin-right: 0.5rem;
+    line-height: 1.1;
+}
+
+.stat-sub {
+    font-size: 0.84rem;
+    color: var(--text-muted);
+}
+
+.hackathon-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+    gap: 1.5rem;
+}
+
+.hackathon-card {
+    padding: 1.85rem 2rem;
+    border-left: 4px solid var(--primary);
+}
+
+.hack-date {
+    display: inline-block;
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: var(--primary);
+    margin-bottom: 0.6rem;
+}
+
+.hackathon-card h3 {
+    font-size: 1.2rem;
+    color: var(--text-main);
+    margin-bottom: 0.65rem;
+}
+
+.hackathon-card p {
+    color: var(--text-muted);
+    font-size: 0.94rem;
+    line-height: 1.65;
+}
+
+.hackathon-card strong {
+    color: var(--text-main);
 }
 
 /* Contact Section */
