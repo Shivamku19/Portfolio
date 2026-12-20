@@ -274,4 +274,66 @@ document.addEventListener('DOMContentLoaded', () => {
             if (e.key === 'Escape' && !projectModal.hidden) closeProjectModal();
         });
     }
+
+    // Certificate category filtering
+    const certTabs = document.querySelectorAll('[data-cert-filter]');
+    const certCards = document.querySelectorAll('[data-cert-category]');
+
+    certTabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+            const filter = tab.dataset.certFilter;
+            certTabs.forEach(t => {
+                const active = t === tab;
+                t.classList.toggle('active', active);
+                t.setAttribute('aria-selected', String(active));
+            });
+            certCards.forEach(card => {
+                const categories = (card.dataset.certCategory || '').split(' ');
+                const show = filter === 'all' || categories.includes(filter);
+                card.classList.toggle('is-hidden', !show);
+            });
+        });
+    });
+
+    // Certificate Image Lightbox
+    const lightboxModal = document.getElementById('lightbox-modal');
+    const lightboxImg = document.getElementById('lightbox-img');
+    const lightboxTitle = document.getElementById('lightbox-title');
+
+    const closeLightbox = () => {
+        if (!lightboxModal) return;
+        lightboxModal.hidden = true;
+        lightboxImg.src = '';
+        document.body.style.overflow = '';
+    };
+
+    if (lightboxModal && lightboxImg && lightboxTitle) {
+        const openLightbox = (src, title) => {
+            lightboxImg.src = src;
+            lightboxImg.alt = title || 'Certificate preview';
+            lightboxTitle.textContent = title || '';
+            lightboxModal.hidden = false;
+            document.body.style.overflow = 'hidden';
+        };
+
+        document.querySelectorAll('[data-lightbox-src]').forEach(trigger => {
+            trigger.addEventListener('click', () => {
+                openLightbox(trigger.dataset.lightboxSrc, trigger.dataset.lightboxTitle);
+            });
+            trigger.addEventListener('keydown', (e) => {
+                if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    openLightbox(trigger.dataset.lightboxSrc, trigger.dataset.lightboxTitle);
+                }
+            });
+        });
+
+        document.getElementById('lightbox-close')?.addEventListener('click', closeLightbox);
+        lightboxModal.addEventListener('click', (e) => {
+            if (e.target === lightboxModal) closeLightbox();
+        });
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && !lightboxModal.hidden) closeLightbox();
+        });
+    }
 });
