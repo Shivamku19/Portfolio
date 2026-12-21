@@ -255,10 +255,14 @@ document.addEventListener('DOMContentLoaded', () => {
             status.className = 'form-status error';
             return;
         }
-        window.location.href = `mailto:shivamgzp612005@gmail.com?subject=${encodeURIComponent(`Portfolio Inquiry from ${name}`)}&body=${encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\n${msg}`)}`;
-        status.textContent = 'Opening your email app...';
+        const subject = `Portfolio Inquiry from ${name}`;
+        const body = `Name: ${name}\nEmail: ${email}\n\n${msg}`;
+        const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=shivamgzp612005@gmail.com&su=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+        const mailtoUrl = `mailto:shivamgzp612005@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+        window.open(gmailUrl, '_blank', 'noopener,noreferrer');
         status.className = 'form-status';
-        showToast('Message ready to send');
+        status.innerHTML = `<a href="${gmailUrl}" target="_blank" rel="noopener noreferrer" class="link-accent">Open Gmail ↗</a> · <a href="${mailtoUrl}" class="link-muted">Use mail app ↗</a>`;
+        showToast('Opening Gmail compose');
         form.reset();
     });
 
