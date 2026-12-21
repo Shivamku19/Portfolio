@@ -118,16 +118,20 @@ document.addEventListener('DOMContentLoaded', () => {
     };
 
     const caseModal = document.getElementById('case-modal');
+    let lastFocusedBeforeCase = null;
     const closeCase = () => {
         if (!caseModal) return;
         caseModal.hidden = true;
         document.body.style.overflow = '';
+        lastFocusedBeforeCase?.focus();
+        lastFocusedBeforeCase = null;
     };
 
     document.querySelectorAll('[data-open-case]').forEach(card => {
         const open = () => {
             const p = projects[card.dataset.openCase];
             if (!p || !caseModal) return;
+            lastFocusedBeforeCase = document.activeElement;
             document.getElementById('case-kicker').textContent = p.kicker;
             document.getElementById('case-title').textContent = p.title;
             document.getElementById('case-subtitle').textContent = p.subtitle;
@@ -143,6 +147,7 @@ document.addEventListener('DOMContentLoaded', () => {
             document.getElementById('case-github').href = p.github;
             caseModal.hidden = false;
             document.body.style.overflow = 'hidden';
+            document.getElementById('case-close')?.focus();
         };
         card.addEventListener('click', open);
         card.addEventListener('keydown', (e) => {
