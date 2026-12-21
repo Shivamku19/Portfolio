@@ -14,7 +14,7 @@ I'm Shivam Kumar, a B.Tech CSE student at **IIIT Bhagalpur (2023–2027, CGPA 7.
 - **Coding Stats:** Highlights across Codolio (`1000+` DSA problems), LeetCode (`1751` max rating, `400+` solved), CodeChef (`1596` max rating), and Hactopia (`Top 5` finalist).
 - **About & Skills:** Education overview, internship summary, and grouped skill chips (Languages, Web & AI, Databases & Tools).
 - **Projects:** 2×2 grid of my main projects with screenshots and a popup modal showing details, tech stack, live links, and source repos.
-- **Experience & Hackathons:** My TIP2TRIP LLP internship, IIIT Bhagalpur coursework, and hackathon/contest highlights.
+- **Experience & Hackathons:** My TIP2TRIP LLP internship, top open source contributions (`openchamber/openchamber` & `LearningCircuit/local-deep-research`), IIIT Bhagalpur coursework, and hackathon/contest highlights.
 - **Certificates:** Filterable section (`All`, `Dev`, `DSA`) with lightbox zoom, PDF preview, download, and verify links.
 - **Contact:** One-click copy buttons for email/phone and a validated contact form that opens your email client.
 - **Navigation & Extras:** Auto-hiding navbar with scroll progress bar, active section highlighting, mobile menu, back-to-top button, and basic keyboard/accessibility support (focus return on modals, reduced motion).
