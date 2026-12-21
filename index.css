@@ -502,7 +502,8 @@ img { display: block; max-width: 100%; }
     object-fit: contain;
     object-position: center;
     background: #0d0d0d;
-    transition: opacity 0.25s ease;
+    filter: brightness(0.92) contrast(1.02);
+    transition: opacity 0.25s ease, filter 0.25s ease;
 }
 
 .project-img-crop-bottom {
