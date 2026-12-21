@@ -536,7 +536,16 @@ img { display: block; max-width: 100%; }
     stroke-width: 2.2;
     stroke-linecap: round;
 }
-.gym-svg .joint { fill: var(--accent); stroke: var(--accent); }
+.gym-svg .joint {
+    fill: var(--accent);
+    stroke: var(--accent);
+    animation: pulse-joint 2s ease-in-out infinite;
+}
+
+@keyframes pulse-joint {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.4; }
+}
 .gym-label {
     font-family: var(--font-mono);
     font-size: 11px;
