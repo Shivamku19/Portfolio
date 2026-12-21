@@ -181,20 +181,25 @@ document.addEventListener('DOMContentLoaded', () => {
     const lightbox = document.getElementById('lightbox-modal');
     const lightboxImg = document.getElementById('lightbox-img');
     const lightboxTitle = document.getElementById('lightbox-title');
+    let lastFocusedBeforeLightbox = null;
     const closeLightbox = () => {
         if (!lightbox) return;
         lightbox.hidden = true;
         lightboxImg.src = '';
         document.body.style.overflow = '';
+        lastFocusedBeforeLightbox?.focus();
+        lastFocusedBeforeLightbox = null;
     };
 
     document.querySelectorAll('[data-lightbox-src]').forEach(btn => {
         btn.addEventListener('click', () => {
+            lastFocusedBeforeLightbox = document.activeElement;
             lightboxImg.src = btn.dataset.lightboxSrc;
             lightboxImg.alt = btn.dataset.lightboxTitle || 'Certificate';
             lightboxTitle.textContent = btn.dataset.lightboxTitle || '';
             lightbox.hidden = false;
             document.body.style.overflow = 'hidden';
+            document.getElementById('lightbox-close')?.focus();
         });
     });
 
