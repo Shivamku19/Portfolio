@@ -388,15 +388,19 @@ img { display: block; max-width: 100%; }
 }
 
 .stat-item {
+    position: relative;
     padding: 26px 20px;
     border-right: 1px solid var(--line);
     display: flex;
     flex-direction: column;
     gap: 4px;
-    transition: background 0.2s ease;
+    transition: background 0.2s ease, box-shadow 0.2s ease;
 }
 .stat-item:last-child { border-right: none; }
-.stat-item:hover { background: rgba(255, 140, 89, 0.05); }
+.stat-item:hover {
+    background: rgba(255, 140, 89, 0.05);
+    box-shadow: inset 0 2px 0 var(--accent);
+}
 
 .stat-item strong {
     font-family: var(--font-display);
