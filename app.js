@@ -225,9 +225,14 @@ document.addEventListener('DOMContentLoaded', () => {
     };
 
     document.querySelectorAll('[data-copy]').forEach(btn => {
+        const original = btn.textContent;
+        let timer;
         btn.addEventListener('click', async () => {
             const val = btn.dataset.copy;
             try { await navigator.clipboard.writeText(val); } catch {}
+            btn.textContent = 'Copied!';
+            clearTimeout(timer);
+            timer = setTimeout(() => { btn.textContent = original; }, 1800);
             showToast(`Copied: ${val}`);
         });
     });
