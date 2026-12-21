@@ -20,7 +20,9 @@ A fast, minimalist dark-editorial developer portfolio built for **Shivam Kumar**
 - **Experience, Hackathons & Education** — Full Stack Developer internship at **TIP2TRIP LLP**, hackathon achievements (**Hactopia**, **Smart India Hackathon**, **CodeChef Starters 146**), and **IIIT Bhagalpur** coursework.
 - **Verified Certificates Gallery** — Filterable (`All`, `Dev`, `DSA`) grid of **5 displayed certificates** with zoomable image lightbox, PDF viewer, download links, and online verification links.
 - **Contact Section** — One-click copy-to-clipboard buttons with toast notifications and a validated contact form that prepares an email draft via `mailto:`.
-- **Accessibility & Performance** — Semantic HTML5, skip-to-content link, ARIA roles/labels, keyboard support (`Escape` to close modals/drawer, `Enter`/`Space` on project cards), and lazy-loaded images.
+- **Accessibility & Performance** — Semantic HTML5, skip-to-content link, ARIA roles/labels, modal/lightbox focus return, `prefers-reduced-motion` support, priority hero image loading, and lazy-loaded screenshots.
+- **SEO & Deployment Polish** — Canonical URL, Open Graph & Twitter Card meta tags, JSON-LD `Person` schema, `robots.txt`, `sitemap.xml`, and `vercel.json` security/caching headers.
+- **Back-to-Top Control** — Floating smooth-scroll return button that appears after scrolling down the page.
 
 ---
 
