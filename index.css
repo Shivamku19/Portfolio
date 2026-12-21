@@ -515,7 +515,8 @@ img { display: block; max-width: 100%; }
 .project-card:hover .project-img,
 .project-card:hover .project-img-crop-bottom {
     transform: none;
-    opacity: 0.96;
+    opacity: 1;
+    filter: brightness(1) contrast(1.03);
 }
 
 .project-thumb-gym {
