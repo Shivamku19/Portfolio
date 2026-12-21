@@ -65,6 +65,9 @@ Portfolio/
 ├── index.html                  # Main semantic markup & sections
 ├── index.css                   # Dark editorial theme, layout & responsive styles
 ├── app.js                      # Navigation, modals, filters, lightbox, clipboard & form validation
+├── robots.txt                  # Search engine crawler instructions
+├── sitemap.xml                 # XML sitemap for indexing
+├── vercel.json                 # Security & asset cache headers for Vercel
 ├── assets/
 │   ├── Shivam_Kumar_Resume.pdf # Resume PDF linked from navbar & hero
 │   ├── images/                 # Profile photo & project preview screenshots
