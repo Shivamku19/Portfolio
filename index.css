@@ -829,11 +829,13 @@ img { display: block; max-width: 100%; }
     color: var(--ink);
     font-family: var(--font-sans);
     font-size: 14px;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
 .contact-form input:focus,
 .contact-form textarea:focus {
     outline: none;
     border-color: var(--accent);
+    box-shadow: 0 0 0 3px rgba(255, 140, 89, 0.14);
 }
 
 .form-bottom {
