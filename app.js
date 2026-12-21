@@ -3,6 +3,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const floatingNav = document.getElementById('floating-nav');
     const menuBtn = document.getElementById('nav-menu-btn');
     const mobileDrawer = document.getElementById('mobile-drawer');
+    const backToTop = document.getElementById('back-to-top');
 
     // Scroll progress bar & auto-hiding navbar
     let lastY = window.scrollY;
@@ -11,6 +12,9 @@ document.addEventListener('DOMContentLoaded', () => {
         const max = document.documentElement.scrollHeight - window.innerHeight;
         if (scrollProgress) {
             scrollProgress.style.transform = `scaleX(${max > 0 ? Math.min(1, y / max) : 0})`;
+        }
+        if (backToTop) {
+            backToTop.hidden = y < 480;
         }
         if (floatingNav && mobileDrawer?.hidden !== false) {
             if (y > 120 && y > lastY + 5) {
@@ -21,6 +25,10 @@ document.addEventListener('DOMContentLoaded', () => {
         }
         lastY = y;
     }, { passive: true });
+
+    backToTop?.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
 
     // Mobile drawer
     const closeDrawer = () => {
