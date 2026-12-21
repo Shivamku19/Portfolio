@@ -697,9 +697,20 @@ img { display: block; max-width: 100%; }
 }
 
 .cert-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
     gap: 20px;
+}
+
+.cert-card {
+    flex: 0 1 calc((100% - 40px) / 3);
+    min-width: 260px;
+    transition: transform 0.25s var(--ease);
+}
+
+.cert-card:hover {
+    transform: translateY(-2px);
 }
 
 .cert-card.hidden-card { display: none; }
