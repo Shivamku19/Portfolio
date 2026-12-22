@@ -1029,8 +1029,139 @@ img { display: block; max-width: 100%; }
     .hero { padding: 104px 0 48px; }
 }
 
+/* Snowfall Canvas (LeetCode-style winter ambience) */
+.snow-canvas {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 900;
+    opacity: 1;
+    transition: opacity 0.45s var(--ease);
+}
+.snow-canvas.is-off {
+    opacity: 0;
+}
+
+.snow-toggle {
+    width: 34px;
+    height: 34px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 140, 89, 0.45);
+    background: rgba(255, 140, 89, 0.08);
+    color: var(--ink);
+    font-size: 15px;
+    line-height: 1;
+    transition: border-color 0.25s ease, color 0.25s ease, background 0.25s ease, transform 0.25s var(--ease), opacity 0.25s ease;
+}
+.snow-toggle:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+    transform: rotate(30deg);
+}
+.snow-toggle[aria-pressed="false"] {
+    border-color: var(--line);
+    background: transparent;
+    color: var(--muted);
+    opacity: 0.72;
+}
+
+/* Stylish Custom Cursor (desktop fine pointers only) */
+.cursor-dot,
+.cursor-ring {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    pointer-events: none;
+    border-radius: 50%;
+    will-change: transform, width, height, opacity;
+}
+
+@media (pointer: fine) {
+    html.has-custom-cursor,
+    html.has-custom-cursor body,
+    html.has-custom-cursor a,
+    html.has-custom-cursor button,
+    html.has-custom-cursor [role="button"],
+    html.has-custom-cursor label {
+        cursor: none;
+    }
+
+    html.has-custom-cursor input,
+    html.has-custom-cursor textarea {
+        cursor: text;
+    }
+
+    .cursor-dot {
+        display: block;
+        width: 6px;
+        height: 6px;
+        background: var(--accent);
+        box-shadow: 0 0 10px rgba(255, 140, 89, 0.75);
+        z-index: 5000;
+        transform: translate3d(-100px, -100px, 0) translate(-50%, -50%);
+        transition: opacity 0.2s ease, width 0.2s var(--ease), height 0.2s var(--ease), background 0.2s ease;
+    }
+
+    .cursor-ring {
+        display: block;
+        width: 34px;
+        height: 34px;
+        border: 1.5px solid rgba(241, 238, 232, 0.55);
+        background: rgba(255, 140, 89, 0.03);
+        box-shadow: 0 0 16px rgba(241, 238, 232, 0.08);
+        z-index: 4999;
+        transform: translate3d(-100px, -100px, 0) translate(-50%, -50%);
+        transition:
+            width 0.25s var(--ease),
+            height 0.25s var(--ease),
+            border-color 0.25s ease,
+            background 0.25s ease,
+            box-shadow 0.25s ease,
+            opacity 0.25s ease;
+    }
+
+    .cursor-ring.is-hovering {
+        width: 50px;
+        height: 50px;
+        border-color: var(--accent);
+        background: rgba(255, 140, 89, 0.08);
+        box-shadow: 0 0 22px rgba(255, 140, 89, 0.28);
+    }
+
+    .cursor-dot.is-hovering {
+        width: 8px;
+        height: 8px;
+        background: var(--ink);
+        box-shadow: 0 0 12px rgba(241, 238, 232, 0.9);
+    }
+
+    .cursor-ring.is-pressed {
+        width: 26px;
+        height: 26px;
+        border-color: var(--accent);
+        background: rgba(255, 140, 89, 0.14);
+    }
+
+    .cursor-dot.is-text,
+    .cursor-ring.is-text {
+        opacity: 0.25;
+    }
+
+    .cursor-dot.is-hidden,
+    .cursor-ring.is-hidden {
+        opacity: 0;
+    }
+}
+
 @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
+    .snow-canvas, .cursor-dot, .cursor-ring { display: none !important; }
     *, *::before, *::after {
         animation-duration: 0.01ms !important;
         animation-iteration-count: 1 !important;
