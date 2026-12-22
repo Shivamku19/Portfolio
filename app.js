@@ -280,6 +280,41 @@ document.addEventListener('DOMContentLoaded', () => {
         sections.forEach(s => obs.observe(s));
     }
 
+    // Theme Toggle (Dark / Light)
+    const themeToggle = document.getElementById('theme-toggle');
+    const themeMeta = document.querySelector('meta[name="theme-color"]');
+    const THEME_KEY = 'portfolio-theme';
+
+    const applyTheme = (theme) => {
+        const isLight = theme === 'light';
+        document.documentElement.setAttribute('data-theme', isLight ? 'light' : 'dark');
+        if (themeMeta) {
+            themeMeta.setAttribute('content', isLight ? '#f6f3ee' : '#030303');
+        }
+        if (themeToggle) {
+            const label = isLight ? 'Switch to dark theme' : 'Switch to light theme';
+            themeToggle.setAttribute('aria-label', label);
+            themeToggle.setAttribute('title', label);
+            themeToggle.setAttribute('aria-pressed', String(isLight));
+        }
+    };
+
+    if (themeToggle) {
+        let initialTheme = 'dark';
+        try {
+            const saved = localStorage.getItem(THEME_KEY);
+            if (saved === 'light' || saved === 'dark') initialTheme = saved;
+        } catch {}
+        applyTheme(initialTheme);
+
+        themeToggle.addEventListener('click', () => {
+            const current = document.documentElement.getAttribute('data-theme') === 'light' ? 'light' : 'dark';
+            const next = current === 'light' ? 'dark' : 'light';
+            applyTheme(next);
+            try { localStorage.setItem(THEME_KEY, next); } catch {}
+        });
+    }
+
     // Stylish Custom Cursor (desktop fine pointers only)
     const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     const isFinePointer = window.matchMedia('(pointer: fine)').matches;
