@@ -1029,53 +1029,6 @@ img { display: block; max-width: 100%; }
     .hero { padding: 104px 0 48px; }
 }
 
-/* Snowfall Canvas (LeetCode-style winter ambience) */
-.snow-canvas {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100vw;
-    height: 100vh;
-    margin: 0;
-    padding: 0;
-    border: none;
-    outline: none;
-    background: transparent;
-    pointer-events: none;
-    z-index: 900;
-    opacity: 1;
-    transition: opacity 0.45s var(--ease);
-}
-.snow-canvas.is-off {
-    opacity: 0;
-}
-
-.snow-toggle {
-    width: 34px;
-    height: 34px;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    border-radius: 8px;
-    border: 1px solid rgba(255, 140, 89, 0.45);
-    background: rgba(255, 140, 89, 0.08);
-    color: var(--ink);
-    font-size: 15px;
-    line-height: 1;
-    transition: border-color 0.25s ease, color 0.25s ease, background 0.25s ease, transform 0.25s var(--ease), opacity 0.25s ease;
-}
-.snow-toggle:hover {
-    border-color: var(--accent);
-    color: var(--accent);
-    transform: rotate(30deg);
-}
-.snow-toggle[aria-pressed="false"] {
-    border-color: var(--line);
-    background: transparent;
-    color: var(--muted);
-    opacity: 0.72;
-}
-
 /* Stylish Custom Cursor (desktop fine pointers only) */
 .cursor-dot,
 .cursor-ring {
@@ -1167,7 +1120,7 @@ img { display: block; max-width: 100%; }
 
 @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
-    .snow-canvas, .cursor-dot, .cursor-ring { display: none !important; }
+    .cursor-dot, .cursor-ring { display: none !important; }
     *, *::before, *::after {
         animation-duration: 0.01ms !important;
         animation-iteration-count: 1 !important;
