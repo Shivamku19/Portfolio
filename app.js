@@ -449,11 +449,15 @@ document.addEventListener('DOMContentLoaded', () => {
         };
 
         const resize = () => {
+            const rect = snowCanvas.getBoundingClientRect();
+            const nextW = Math.max(1, Math.round(rect.width || window.innerWidth));
+            const nextH = Math.max(1, Math.round(rect.height || window.innerHeight));
             const dpr = Math.min(window.devicePixelRatio || 1, 2);
-            width = window.innerWidth;
-            height = window.innerHeight;
-            snowCanvas.width = Math.floor(width * dpr);
-            snowCanvas.height = Math.floor(height * dpr);
+
+            width = nextW;
+            height = nextH;
+            snowCanvas.width = Math.round(width * dpr);
+            snowCanvas.height = Math.round(height * dpr);
             ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
 
             const targetCount = Math.min(125, Math.max(45, Math.floor(width / 12)));
@@ -462,9 +466,19 @@ document.addEventListener('DOMContentLoaded', () => {
             } else if (flakes.length > targetCount) {
                 flakes.length = targetCount;
             }
+            // Spread existing flakes across the full new viewport bounds if resized larger
+            for (let i = 0; i < flakes.length; i++) {
+                if (flakes[i].x > width || flakes[i].y > height) {
+                    flakes[i] = makeFlake(true);
+                }
+            }
         };
 
         const render = () => {
+            const rect = snowCanvas.getBoundingClientRect();
+            if (Math.abs(rect.width - width) > 2 || Math.abs(rect.height - height) > 2) {
+                resize();
+            }
             ctx.clearRect(0, 0, width, height);
             time += 1;
             const globalWind = Math.sin(time * 0.004) * 0.35;
@@ -554,6 +568,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
         document.addEventListener('visibilitychange', syncSnowState);
         window.addEventListener('resize', resize, { passive: true });
+        window.visualViewport?.addEventListener('resize', resize, { passive: true });
 
         resize();
         syncSnowState();
